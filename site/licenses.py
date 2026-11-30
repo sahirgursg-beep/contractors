@@ -463,5 +463,97 @@ GUIDES += [
     },
 ]
 
+GUIDES += [
+    {
+        "code": "AL", "slug": "alabama", "name": "Alabama", "agency": "Licensing Board for General Contractors and Home Builders Licensure Board",
+        "answer": "Yes. Alabama licenses residential work over $10,000 through the Home Builders Licensure Board, residential roofing over $2,500, and commercial and industrial work through a separate Licensing Board for General Contractors.",
+        "facts": [("Residential license from", "over $10,000"), ("Residential roofing from", "over $2,500"), ("Roofer bond", "$10,000"), ("Boards", "2")],
+        "body": """
+<h2>Residential: Home Builders Licensure Board</h2>
+<p>Construction, remodeling, repair or improvement of a residential structure needs a home builders license (limited or unlimited) when the cost, labor and materials included, is over $10,000. Residential roofing over $2,500 needs a home builders roofer license and a $10,000 bond.</p>
+<p>Subcontractors employed by a licensed builder do not need their own residential license, and work on manufactured homes is regulated by a different commission.</p>
+<h2>Commercial: Licensing Board for General Contractors</h2>
+<p>Commercial, industrial and public construction above the board’s dollar threshold needs a general contractor license from the Licensing Board for General Contractors, in one or more classifications, with financial statements and insurance. The commercial threshold was raised by law in 2024, so older guides may show an outdated amount; confirm the current figure with the board.</p>
+<p>Electrical, HVAC, plumbing and gas work are licensed by their own state boards.</p>
+""",
+        "costs": [],
+        "links": [("Alabama Home Builders Licensure Board", "https://hblb.alabama.gov/"), ("Alabama Licensing Board for General Contractors", "https://genconbd.alabama.gov/")],
+    },
+    {
+        "code": "LA", "slug": "louisiana", "name": "Louisiana", "agency": "Louisiana State Licensing Board for Contractors (LSLBC)",
+        "answer": "Yes. Louisiana requires a commercial license for commercial projects of $50,000 or more, a residential license for residential work over $75,000, and a home improvement registration for work on existing homes from $7,500 to $75,000.",
+        "facts": [("Commercial license from", "$50,000"), ("Residential license from", "over $75,000"), ("Home improvement registration", "$7,500–$75,000"), ("Board", "LSLBC")],
+        "body": """
+<h2>License types</h2>
+{costs}
+<p>Commercial means any project except residential structures of no more than four dwelling units. Subcontractors and specialty trades on commercial projects of $50,000 or more also need a license, and hazardous materials work needs a license for any amount.</p>
+<h2>Home improvement registration</h2>
+<p>Remodeling and repair of existing homes valued over $7,500 and up to $75,000 needs a home improvement registration; it does not cover swimming pools. Contractors holding a residential license, or a commercial license with the building construction classification, do not need a separate registration.</p>
+""",
+        "costs": [["Commercial license", "Commercial projects of $50,000 or more"], ["Residential license", "Residential construction or home improvement over $75,000"],
+                  ["Home improvement registration", "Work on existing homes over $7,500 up to $75,000"], ["Mold remediation license", "Remediation projects of $7,500 or more"]],
+        "costs_head": ["Credential", "When it is required"],
+        "links": [("LSLBC: types of licenses", "https://lslbc.louisiana.gov/?p=6334")],
+    },
+    {
+        "code": "MN", "slug": "minnesota", "name": "Minnesota", "agency": "Department of Labor and Industry (DLI)",
+        "answer": "Yes, for residential work. Minnesota requires a residential building contractor or residential remodeler license from DLI for contractors working directly for owners of one- to four-unit homes, unless their residential receipts stay under $15,000 a year.",
+        "facts": [("Licensing agency", "DLI"), ("Exemption", "under $15,000 a year"), ("Continuing education", "14 hours / 2 years"), ("Licensed", "the business")],
+        "body": """
+<h2>Two residential licenses</h2>
+<ul><li><b>Residential building contractor:</b> new homes and all remodeling work.</li>
+<li><b>Residential remodeler:</b> work on existing structures only; cannot build new homes or detached garages.</li></ul>
+<p>Roofing-only contractors can hold a residential roofer license instead. Owners who build or improve homes for resale need a license too, as do companies installing residential solar panels.</p>
+<h2>Requirements</h2>
+<ul><li>The license is issued to the business, which names a qualifying person who passes the state exam.</li>
+<li>The qualifying person completes 14 hours of approved continuing education every two years, including one hour on the energy code and one on business management.</li>
+<li>Liability insurance, workers’ compensation compliance, an active filing with the Secretary of State, and a payment into the contractor recovery fund.</li></ul>
+<h2>Small contractors</h2>
+<p>Contractors whose gross annual receipts from residential work requiring a license are under $15,000 can file for a certificate of exemption instead. If receipts go over $15,000 in a year, they must surrender the certificate and get a license.</p>
+""",
+        "costs": [],
+        "links": [("Minnesota DLI: residential contractor licensing", "https://dli.mn.gov/business/residential-contractors/residential-contractor-licensing"),
+                  ("Minnesota Statutes 326B.805", "https://www.revisor.mn.gov/statutes/cite/326B.805")],
+    },
+    {
+        "code": "OR", "slug": "oregon", "name": "Oregon", "agency": "Construction Contractors Board (CCB)",
+        "answer": "Yes. Oregon requires a Construction Contractors Board license for virtually all construction work done for pay, with no dollar threshold. Licensing takes a 16-hour course, an exam, a bond and insurance.",
+        "facts": [("Licensing board", "CCB"), ("Dollar threshold", "None"), ("Pre-license training", "16 hours"), ("Residential GC bond", "$25,000")],
+        "body": """
+<h2>How to get licensed</h2>
+<ol><li>Choose a Responsible Managing Individual (RMI), an owner or manager of the business, who completes 16 hours of pre-license training and passes the Oregon exam.</li>
+<li>Register the business with the Oregon Secretary of State.</li>
+<li>Pick an endorsement (residential, commercial or both, general or specialty), which sets your bond and insurance.</li>
+<li>File the surety bond and proof of liability insurance with the CCB as certificate holder, and apply.</li></ol>
+<h2>Residential bonds and insurance</h2>
+{costs}
+<p>Bond amounts rose on January 1, 2024. Commercial endorsements have their own, higher bond and insurance requirements and need documented experience.</p>
+""",
+        "costs": [["Residential general contractor", "$25,000 bond", "$500,000 per occurrence"], ["Residential specialty contractor", "$20,000 bond", "see CCB endorsement chart"]],
+        "costs_head": ["Endorsement", "Bond", "Liability insurance"],
+        "links": [("Oregon CCB: get a license", "https://www.oregon.gov/ccb/Pages/ccb%20license.aspx"), ("CCB endorsement chart (PDF)", "https://www.oregon.gov/ccb/Documents/Endorsement%20Chart.pdf")],
+    },
+    {
+        "code": "UT", "slug": "utah", "name": "Utah", "agency": "Division of Professional Licensing (DOPL)",
+        "answer": "Yes. Utah licenses contractors through DOPL. General contractor classifications (B100, R100, E100 and others) need a 30-hour pre-licensure course, two years of paid experience and the Utah Contractor Business and Law exam.",
+        "facts": [("Licensing agency", "DOPL"), ("Pre-licensure course", "25 + 5 hours"), ("Experience (GC)", "2 years / 4,000 hours"), ("Exam", "Business and Law")],
+        "body": """
+<h2>General contractor classifications</h2>
+<ul><li><b>B100</b> General Contractor</li><li><b>R100</b> Residential and Small Commercial Contractor</li><li><b>E100</b> General Engineering Contractor</li>
+<li><b>P200 / P201</b> General and Residential Plumbing Contractor</li><li><b>E200 / E201</b> General and Residential Electrical Contractor</li></ul>
+<p>Specialty contractors (the S classifications, such as HVAC) have their own, lighter requirements.</p>
+<h2>Requirements for a general contractor license</h2>
+<ul><li>A 25-hour pre-licensure course plus a 5-hour business and law course from an approved provider.</li>
+<li>At least two years (4,000 hours) of paid construction experience.</li>
+<li>Passing the Utah Contractor Business and Law exam.</li>
+<li>General liability insurance and, depending on your financial answers on the application, a license bond.</li></ul>
+<p>Plumbing and electrical contractors must also be or employ licensed master plumbers or electricians.</p>
+""",
+        "costs": [],
+        "links": [("Utah DOPL: general contractor license", "https://commerce.utah.gov/dopl/contracting/apply-for-a-license/general-contractor/"),
+                  ("Utah DOPL: contracting FAQ", "https://commerce.utah.gov/dopl/contracting/frequently-asked-questions/")],
+    },
+]
+
 for g in GUIDES:
     g["body"] = g["body"].replace("{costs}", T(g.get("costs_head", ["Item", "Amount"]), g["costs"]) if g["costs"] else "")
