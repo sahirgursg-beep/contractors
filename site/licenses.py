@@ -555,5 +555,83 @@ GUIDES += [
     },
 ]
 
+GUIDES += [
+    {
+        "code": "KY", "slug": "kentucky", "name": "Kentucky", "agency": "Local governments, plus the Department of Housing, Buildings and Construction for trades",
+        "answer": "Kentucky has no statewide general contractor license; cities and counties such as Louisville and Lexington license general contractors. The state licenses electrical, plumbing and HVAC contractors through the Department of Housing, Buildings and Construction.",
+        "facts": [("State GC license", "None"), ("State trade licenses", "Electrical, plumbing, HVAC"), ("State agency", "DHBC"), ("GC licensing", "Local")],
+        "body": """
+<h2>State trade licenses</h2>
+<p>The Kentucky Department of Housing, Buildings and Construction (HBC) licenses electrical, plumbing and HVAC contractors, and those licenses are required wherever the work is done in the state. Each trade has its own experience and exam requirements. A local general contractor license does not authorize trade work, and a state trade license does not cover general contracting.</p>
+<h2>General contractors: local licenses</h2>
+<p>General contracting is licensed by local governments. Louisville Metro, Lexington and other cities and counties set their own registration, insurance and permit rules, so check with the building department where you will work. General contractors usually subcontract electrical, plumbing and HVAC work to state-licensed contractors.</p>
+""",
+        "costs": [],
+        "links": [("Kentucky Department of Housing, Buildings and Construction", "https://dhbc.ky.gov/")],
+    },
+    {
+        "code": "OK", "slug": "oklahoma", "name": "Oklahoma", "agency": "Construction Industries Board (trades and roofing), local governments",
+        "answer": "Oklahoma does not require a state license for general contracting. The Construction Industries Board licenses the building trades and requires roofing contractors to register.",
+        "facts": [("State GC license", "None"), ("Roofing", "CIB registration"), ("Roofer insurance", "$500,000"), ("Commercial roofing", "$1,000,000 + endorsement")],
+        "body": """
+<h2>General contractors</h2>
+<p>The Construction Industries Board states that general contractors are not currently required to have a state license in Oklahoma. Cities such as Oklahoma City and Tulsa have their own registration and permit rules.</p>
+<h2>Roofing contractors</h2>
+<p>Under the Roofing Contractor Registration Act, roofing contractors must register with the Construction Industries Board. Commercial roofing also needs a commercial roofer endorsement.</p>
+{costs}
+<h2>Trades</h2>
+<p>The Board also licenses plumbing, electrical and mechanical work, so a general contractor who does that work itself needs the matching state license.</p>
+""",
+        "costs": [["Roofing contractor registration", "at least $500,000 general liability"], ["Registration with commercial endorsement", "at least $1,000,000 general liability"]],
+        "costs_head": ["Credential", "Insurance"],
+        "links": [("Oklahoma Construction Industries Board", "https://oklahoma.gov/cib.html"),
+                  ("CIB: roofing contractor requirements", "https://oklahoma.gov/cib/your-industry/roofing/active-roofing-contractor-requirements.html")],
+    },
+    {
+        "code": "WI", "slug": "wisconsin", "name": "Wisconsin", "agency": "Department of Safety and Professional Services (DSPS)",
+        "answer": "Wisconsin has no general contractor license, but to get a building permit for a one- or two-family home a contractor needs a Dwelling Contractor certification and must hold, or employ, a certified Dwelling Contractor Qualifier.",
+        "facts": [("Agency", "DSPS"), ("Business credential", "Dwelling Contractor"), ("Qualifier course", "12 hours"), ("Continuing education", "12 hours / 2 years")],
+        "body": """
+<h2>Two credentials for home building</h2>
+<ul><li><b>Dwelling Contractor certification</b> is held by the business and requires proof of liability insurance or a bond.</li>
+<li><b>Dwelling Contractor Qualifier</b> is held by an individual: the owner or an employee of the business. It requires a 12-hour approved course in dwelling construction completed within one year before applying.</li></ul>
+<p>No one may obtain a building permit for a one- or two-family dwelling without these credentials, except an owner working on a home they live in.</p>
+<h2>Continuing education</h2>
+<p>Qualifiers must complete at least 12 hours of approved continuing education every two years, including at least 4 hours on construction laws and codes, contracts, liability and risk management.</p>
+<p>Commercial work and the licensed trades (electrical, plumbing, HVAC) have separate requirements.</p>
+""",
+        "costs": [],
+        "links": [("DSPS: Dwelling Contractor Qualifier", "https://dsps.wi.gov/Pages/Professions/DwellingContractorQualifier/Default.aspx"),
+                  ("Wisconsin Admin. Code SPS 305.315", "https://docs.legis.wisconsin.gov/code/admin_code/sps/safety_and_buildings_and_environment/301_319/305/III/315")],
+    },
+    {
+        "code": "MO", "slug": "missouri", "name": "Missouri", "agency": "Local governments",
+        "answer": "Missouri has no statewide general contractor license. Cities and counties license contractors; Kansas City and St. Louis run the largest programs.",
+        "facts": [("State GC license", "None"), ("Licensing", "City or county"), ("Kansas City", "City license"), ("Electrical", "Optional state license")],
+        "body": """
+<h2>Local licensing</h2>
+<p>Contractor licensing in Missouri is set by local governments. In Kansas City, the City Planning and Development Department’s Permits Division licenses contractors, who must hold the right license before pulling permits, and the city business license must be current before a contractor license is renewed. The City of St. Louis and St. Louis County, Springfield, Columbia and other jurisdictions have their own rules.</p>
+<h2>Trades</h2>
+<p>Plumbing and HVAC are licensed locally. Electrical contractors are licensed locally, and the state also offers an optional statewide electrical contractor license.</p>
+<p>Check with the building department in every city or county where you will work, since a license in one does not carry over to another.</p>
+""",
+        "costs": [],
+        "links": [("Kansas City: contractor licensing", "https://bizcare.kcmo.gov/contractor-licensing")],
+    },
+    {
+        "code": "IN", "slug": "indiana", "name": "Indiana", "agency": "Local governments, plus the Professional Licensing Agency for plumbing",
+        "answer": "Indiana has no statewide general contractor license. The state licenses only plumbers and plumbing contractors; general, electrical and HVAC contractors are licensed by cities and counties.",
+        "facts": [("State GC license", "None"), ("State trade license", "Plumbing only"), ("State agency", "IPLA Plumbing Commission"), ("GC licensing", "Local")],
+        "body": """
+<h2>Plumbing: the state license</h2>
+<p>The Indiana Plumbing Commission, part of the Professional Licensing Agency, licenses plumbing apprentices, journeyman plumbers and plumbing contractors. A business needs a licensed plumbing contractor to hold a corporate plumbing contractor license.</p>
+<h2>Everything else: local licenses</h2>
+<p>General contracting, electrical and HVAC work are licensed by local governments. Indianapolis, for example, licenses general contractors and several trades through its Department of Business and Neighborhood Services, and other cities and counties such as Fort Wayne (Allen County) and Evansville (Vanderburgh County) have their own programs. Register your business with the Indiana Secretary of State first.</p>
+""",
+        "costs": [],
+        "links": [("Indiana PLA: plumbing licensing", "https://www.in.gov/pla/professions/plumbing-home/plumbing-licensing-information/")],
+    },
+]
+
 for g in GUIDES:
     g["body"] = g["body"].replace("{costs}", T(g.get("costs_head", ["Item", "Amount"]), g["costs"]) if g["costs"] else "")
