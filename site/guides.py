@@ -1,7 +1,7 @@
 """Explainer guides: /guides/ and /guides/<slug>/."""
 from html import escape as e
 
-REVIEWED = "2026-11-27"
+REVIEWED = "2026-12-02"
 
 GUIDES = [
     {
@@ -56,6 +56,69 @@ GUIDES = [
 <li>For homeowners: look the contractor up on the state board’s license search and ask for the permit number before work starts.</li></ol>
 """,
         "sources": [("ContractorRules state guides (with official board links)", "/state/")],
+    },
+    {
+        "slug": "sam-gov-registration-for-contractors",
+        "title": "SAM.gov registration for contractors: UEI, timing, renewal and scams",
+        "short": "SAM.gov registration",
+        "desc": "What a contractor needs to register in SAM.gov, how long it takes to become active, why it must be renewed every year, and how to avoid paying for something that is free.",
+        "tool": ("/federal-bids/", "See open federal construction bids"),
+        "body": """
+<p>Before a federal agency can award you a contract, your business needs an active registration in the System for Award Management, SAM.gov. It is the government’s single record of who you are, where you get paid and what you certify about your business.</p>
+<h2>UEI only, or full registration</h2>
+<p>SAM.gov offers two levels. You can get just a <b>Unique Entity ID (UEI)</b>, a 12-character identifier, which is enough for some subcontracting and reporting. To bid on and receive federal contracts yourself you need a <b>full entity registration</b>, which also gives you a UEI. Both are free, and the UEI does not expire.</p>
+<h2>What to have ready</h2>
+<ul><li>Your legal business name and physical address exactly as the IRS has them, and your taxpayer ID (EIN or SSN).</li>
+<li>Bank account and routing details for electronic payment.</li>
+<li>The NAICS codes that describe your work. Construction is sector 23; see <a href="/naics/construction/">construction NAICS codes and size standards</a>.</li>
+<li>Points of contact for the business, and answers to the representations and certifications (size, ownership, compliance questions).</li></ul>
+<h2>How long it takes</h2>
+<p>Filling in the registration takes under an hour if your details are ready. SAM.gov says activation can take up to 10 business days after you submit, and it can take longer if your name or taxpayer ID does not match IRS records or a CAGE code check needs documents. Start well before you plan to bid.</p>
+<h2>Renew every year</h2>
+<p>A registration stays active for one year. You must renew it every 365 days, and SAM.gov recommends starting about 60 days before it expires. If it lapses, the registration becomes inactive: you keep your UEI, but you cannot receive an award until it is active again. Update it any time your bank, address or ownership changes.</p>
+<h2>It is free: watch for paid “registration” offers</h2>
+<p>Registering, renewing and getting a UEI cost nothing on SAM.gov. Private companies sell registration help and some send official-looking renewal notices. You do not have to pay anyone. Free help is available from the Federal Service Desk and from APEX Accelerators, the government-funded contracting assistance centers.</p>
+<h2>After you are active</h2>
+<ul><li>Search open opportunities on SAM.gov or in our <a href="/federal-bids/">list of open federal construction bids</a>, filtered by state and NAICS code.</li>
+<li>Check your size against the SBA size standard for each code before claiming small-business status on a set-aside.</li>
+<li>Read <a href="/guides/how-to-bid-federal-construction-contracts/">how to find and bid on federal construction contracts</a> for bonds, Davis-Bacon wages and notice types.</li></ul>
+""",
+        "sources": [("SAM.gov: Entity registration", "https://sam.gov/content/entity-registration"),
+                    ("SAM.gov: Get started with registration and the Unique Entity ID", "https://sam.gov/entity-registration"),
+                    ("APEX Accelerators", "https://www.apexaccelerators.us/")],
+    },
+    {
+        "slug": "federal-construction-bonds-miller-act",
+        "title": "Bid, performance and payment bonds on federal construction (Miller Act)",
+        "short": "Federal construction bonds",
+        "desc": "When federal construction contracts need bonds, how much each bond must cover, the payment protections for $35,000 to $150,000 jobs, and how subcontractors use payment bonds.",
+        "tool": ("/federal-bids/", "See open federal construction bids"),
+        "body": """
+<p>Federal property cannot be liened, so the law protects the government and the people who supply labor and materials through bonds instead. The rules come from the Miller Act (40 U.S.C. chapter 31, subchapter III) and Part 28 of the Federal Acquisition Regulation (FAR).</p>
+<h2>Thresholds at a glance</h2>
+<div class="tablewrap"><table><thead><tr><th>Contract value</th><th>What is required</th></tr></thead><tbody>
+<tr><td>$35,000 or less</td><td>No Miller Act bonds or payment protection required by the FAR.</td></tr>
+<tr><td>Over $35,000 up to $150,000</td><td>Payment protection: the contracting officer picks two or more options for you to choose from (see below).</td></tr>
+<tr><td>Over $150,000</td><td>A performance bond and a payment bond, plus a bid guarantee with your bid.</td></tr>
+</tbody></table></div>
+<h2>Performance and payment bonds over $150,000</h2>
+<ul><li><b>Performance bond:</b> guarantees the work is finished. Unless the contracting officer sets a lower amount, it must equal 100% of the original contract price, plus 100% of any increase.</li>
+<li><b>Payment bond:</b> guarantees that subcontractors and suppliers are paid. It must normally equal 100% of the contract price and can never be less than the performance bond.</li></ul>
+<p>You must deliver the bonds before you receive the notice to proceed or start work.</p>
+<h2>Bid guarantees</h2>
+<p>When performance and payment bonds are required, a bid guarantee (usually a bid bond) is required too. It must be at least 20% of your bid price, up to $3 million. In sealed bidding, a missing or inadequate bid guarantee normally means the bid is rejected, so check the amount and the surety before you submit.</p>
+<h2>Jobs between $35,000 and $150,000</h2>
+<p>For these contracts the contracting officer selects two or more payment protections, and you furnish one of them:</p>
+<ul><li>a payment bond;</li><li>an irrevocable letter of credit;</li><li>a tripartite escrow agreement;</li><li>certificates of deposit from a federally insured institution; or</li><li>a deposit of other acceptable securities such as U.S. bonds or notes.</li></ul>
+<h2>Who can write the bond</h2>
+<p>Corporate sureties on federal bonds must appear on the Treasury Department’s list of approved sureties (Circular 570), and each bond must be within that surety’s listed underwriting limit. Individual sureties and other security are allowed only under the FAR’s conditions. Ask your surety agent to confirm before you bid.</p>
+<h2>For subcontractors and suppliers</h2>
+<p>If you work under a prime contractor on a bonded federal job and are not paid, you can claim against the prime’s payment bond instead of filing a lien. Strict deadlines apply, including a notice to the prime contractor within 90 days of your last work for second-tier claimants. Get the bond details from the contracting office early, keep records of your last day of work, and speak to a construction attorney about the deadlines that apply to you.</p>
+""",
+        "sources": [("FAR 28.101-2: bid guarantee amount", "https://www.acquisition.gov/far/28.101-2"),
+                    ("FAR 28.102-1: performance and payment bonds and alternative payment protections", "https://www.acquisition.gov/far/28.102-1"),
+                    ("FAR 28.102-2: amount required", "https://www.acquisition.gov/far/28.102-2"),
+                    ("Treasury: Surety bonds, Circular 570", "https://www.fiscal.treasury.gov/surety-bonds/")],
     },
 ]
 
