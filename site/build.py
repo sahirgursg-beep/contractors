@@ -78,7 +78,9 @@ def page(path, title, desc, body, current="", extra=""):
 <div><b>ContractorRules</b>Public government data for US construction contractors. Not legal advice and not affiliated with any government agency.</div>
 <div><b>Data</b><ul><li><a href="/federal-bids/">Open federal construction bids</a></li><li><a href="/naics/construction/">Construction NAICS size standards</a></li><li><a href="/state/">Contractor licenses by state</a></li><li><a href="/guides/">Guides</a></li></ul></div>
 <div><b>About</b><ul><li><a href="/about/">About the data</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/editorial-policy/">Editorial policy</a></li><li><a href="/contact/">Contact</a></li></ul></div>
-</div></footer>
+</div>
+<div class="wrap" style="margin-top:18px;font-size:13px;opacity:.8">ContractorRules is operated by ZAL Enterprise Ltd, a company registered in England and Wales (company number 17616821). Registered office: 128 City Road, London, EC1V 2NX, United Kingdom.</div>
+</footer>
 </body>
 </html>
 """
@@ -387,6 +389,8 @@ i.addEventListener('input',go);f.addEventListener('submit',function(ev){{ev.prev
 
     privacy = intro("Privacy", "What ContractorRules collects about visitors.")
     privacy += """<section><div class="wrap"><div class="prose">
+<h2>Who we are</h2>
+<p>ContractorRules is operated by ZAL Enterprise Ltd, a company registered in England and Wales (company number 17616821). Registered office: 128 City Road, London, EC1V 2NX, United Kingdom. We are the controller of the personal data described on this page.</p>
 <p>ContractorRules has no accounts. The size check and code lookup run entirely in your browser: what you type is not sent anywhere. Our hosting provider keeps standard server logs (such as IP address and pages requested) for security and to keep the site running.</p>
 <h2>Analytics</h2>
 <p>We use Google Analytics to see which pages are read and how visitors find the site. Google may set cookies and process your IP address and device information to do this. You can block it in any browser with <a href="https://tools.google.com/dlpage/gaoptout">Google’s opt-out add-on</a>.</p>
@@ -400,10 +404,12 @@ i.addEventListener('input',go);f.addEventListener('submit',function(ev){{ev.prev
     # ---- trust pages
     contact = intro("Contact", "How to reach the people behind ContractorRules.", [("/", "ContractorRules"), ("/contact/", "Contact")])
     contact += """<section><div class="wrap prose">
-<p>ContractorRules is an independent site published by Sahir Gür (<a href="https://sahirgur.com/">sahirgur.com</a>). It is not affiliated with any government agency.</p>
+<p>ContractorRules is an independent site published by ZAL Enterprise Ltd (Zync AI Labs) and edited by Sahir Gür (<a href="https://sahirgur.com/">sahirgur.com</a>). It is not affiliated with any government agency.</p>
 <h2>Email</h2><p><a href="mailto:info@sahirgur.com">info@sahirgur.com</a>. We read every message and usually reply within two working days.</p>
 <h2>Corrections</h2><p>If a number, rule or link on the site is wrong or out of date, please tell us the page address and what you found, with a link to the official source if you have one. We check every report against the source and fix confirmed errors, usually the same week.</p>
 <h2>What we cannot help with</h2><p>We cannot give advice on individual cases, file applications or contact agencies on your behalf. For that, please speak to a qualified professional.</p>
+<h2>Company details</h2>
+<p>ContractorRules is operated by ZAL Enterprise Ltd, a company registered in England and Wales (company number 17616821). Registered office: 128 City Road, London, EC1V 2NX, United Kingdom.</p>
 </div></section>"""
     pages["/contact/"] = page("/contact/", "Contact | ContractorRules", "How to contact ContractorRules and report a correction.", contact)
     ed = intro("Editorial policy", "How ContractorRules collects, checks and updates the information it publishes.", [("/", "ContractorRules"), ("/editorial-policy/", "Editorial policy")])
