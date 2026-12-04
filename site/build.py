@@ -4,6 +4,7 @@
 Usage: python3 site/build.py   (from the repo root)
 """
 import html, json, shutil
+import guides, seo
 from datetime import date, datetime
 from pathlib import Path
 
@@ -43,6 +44,9 @@ def std(r):
     return "See SBA footnote", ""
 
 
+DATASETS, ARTICLES = {}, {}  # path -> schema.org fields (filled in build())
+
+
 def page(path, title, desc, body, current="", extra=""):
     nav = [("/federal-bids/", "Federal bids", "bids"), ("/state/", "State licenses", "lic"), ("/naics/construction/", "NAICS size standards", "naics"), ("/guides/", "Guides", "guides"), ("/about/", "About the data", "about")]
     links = "".join(f'<a href="{h}"{" aria-current=page" if k == current else ""}>{t}</a>' for h, t, k in nav)
@@ -61,7 +65,7 @@ def page(path, title, desc, body, current="", extra=""):
 <meta name="theme-color" content="#1F2A33">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 {TAGS}
-<style>{CSS}</style>
+{seo.script(seo.graph(path, body, SITE, "ContractorRules", "Compliance data for US construction contractors: open federal construction bids, SBA size standards for construction NAICS codes and state contractor license requirements.", guides.GUIDES, guides.REVIEWED, DATASETS, ARTICLES))}<style>{CSS}</style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1543873596510156" crossorigin="anonymous"></script>
 {extra}
 </head>
@@ -180,6 +184,21 @@ def build():
     rows = json.loads((DATA / "sba" / "size-standards.json").read_text())
     state = json.loads((DATA / "sba" / "state.json").read_text())
     eff = human(state["effective"])
+    opp = json.loads((DATA / "opportunities" / "state.json").read_text()) if (DATA / "opportunities" / "state.json").exists() else {}
+    DATASETS.update({
+        "/naics/construction/": {
+            "name": "SBA small business size standards for construction NAICS codes",
+            "description": "U.S. Small Business Administration size standards for every construction NAICS code in sectors 236, 237 and 238: the average annual receipts or employee limit that decides whether a contractor counts as a small business for federal contracts.",
+            "sources": [state["source"]], "spatialCoverage": "United States", "dateModified": state["effective"],
+            "keywords": ["SBA size standards", "NAICS 236", "NAICS 237", "NAICS 238", "small business"],
+            "variableMeasured": ["Average annual receipts (million USD)", "Number of employees"]},
+        "/federal-bids/": {
+            "name": "Open federal construction contract opportunities by state and NAICS code",
+            "description": "Open construction solicitations and presolicitations posted on SAM.gov by U.S. federal agencies, with agency, place of performance, NAICS code, set-aside type and response deadline, refreshed twice a day.",
+            "sources": ["https://sam.gov/"], "spatialCoverage": "United States",
+            "dateModified": (opp.get("updated_at") or "")[:10],
+            "keywords": ["federal construction bids", "SAM.gov", "contract opportunities", "set-aside"]},
+    })
     con = [r for r in rows if r["naics"].startswith("23")]
     main = [r for r in con if not r["exception"]]
     exc = {r["naics"]: [x for x in con if x["exception"] and x["naics"] == r["naics"]] for r in main}
@@ -327,6 +346,8 @@ else{{o.className='result no';o.textContent='Over the limit: not small under NAI
 {bidline}
 <h2>Other states</h2><p>{others}</p>
 </div></div></section>'''
+        ARTICLES[f"/state/{g['slug']}/license/"] = {"title": f"{g['name']} contractor license requirements", "desc": g["answer"],
+                                                      "reviewed": CHECKED, "sources": g["links"]}
         pages[f"/state/{g['slug']}/license/"] = page(f"/state/{g['slug']}/license/",
             f"{g['name']} contractor license requirements ({CHECKED[:4]}) | ContractorRules", g["answer"][:155], body, "lic")
 

@@ -139,7 +139,7 @@ def build(pages, page, intro):
         body += f"""<section><div class="wrap prose">{g["body"]}
 <p><a class="btn" href="{g["tool"][0]}">{e(g["tool"][1])}</a></p>
 <h2>Sources</h2><ul>{src}</ul>
-<p class="note">Last reviewed {REVIEWED}. General information, not legal advice.</p>
+<p class="note">Written and reviewed by <a href="https://sahirgur.com/" rel="author">Sahir Gür</a>, editor (<a href="/editorial-policy/">editorial policy</a>). Last reviewed {REVIEWED}. General information, not legal advice.</p>
 <h2>More guides</h2><ul>{more}</ul></div></section>"""
         pages[u] = page(u, f"{g['title']} | ContractorRules", g["desc"], body, "guides")
     return GUIDES
