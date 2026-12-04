@@ -55,6 +55,14 @@ GUIDES = [
 </ul>
 <h2>Trades with no state license</h2>
 <p>General contractors, remodelers, roofers, painters and handymen do not need a state license in Texas.</p>
+<h2>Handyman work in Texas</h2>
+<p>There is no state handyman license. A handyman can do general repairs, carpentry, drywall, painting, flooring and similar work without a state license, but the line is the trade, not the size of the job: any electrical, plumbing or air conditioning work needs a state-licensed person, however small it is. A handyman who takes on that work must either hold the license or hire a licensed trade. Many cities also require a permit, and sometimes contractor registration, for work beyond minor repairs.</p>
+<h2>How to check a Texas contractor</h2>
+<ul>
+<li><b>Electricians and HVAC contractors:</b> search the TDLR license database by name or license number.</li>
+<li><b>Plumbers:</b> use the Texas State Board of Plumbing Examiners license lookup.</li>
+<li><b>General contractors and remodelers:</b> there is no state license to check, so ask for the city registration where it applies, proof of general liability insurance, references, and which licensed electrical, plumbing and HVAC companies they will use.</li>
+</ul>
 <h2>What a general contractor still needs</h2>
 <p>Many cities require contractors to register with the building department before pulling permits, and each city runs its own process. Check with the permit office where the job is. You also need a sales and use tax permit from the Texas Comptroller, and the insurance your clients and the city require.</p>
 <h2>HVAC contractor license</h2>
@@ -66,7 +74,8 @@ GUIDES = [
         "costs_head": ["HVAC Class A minimum insurance", "Amount"],
         "links": [("TDLR: apply for an air conditioning and refrigeration contractor license", "https://www.tdlr.texas.gov/acr/contractor-apply.htm"),
                   ("Texas State Board of Plumbing Examiners", "https://tsbpe.texas.gov/"),
-                  ("16 Tex. Admin. Code § 75.40: contractor insurance requirements", "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-75-40")],
+                  ("16 Tex. Admin. Code § 75.40: contractor insurance requirements", "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-75-40"),
+                  ("TDLR: license search", "https://www.tdlr.texas.gov/LicenseSearch/")],
     },
     {
         "code": "FL", "slug": "florida", "name": "Florida", "agency": "Construction Industry Licensing Board (CILB)",
@@ -89,11 +98,23 @@ GUIDES = [
 </ol>
 <h2>Insurance</h2>
 {costs}
+<h2>Specialty licenses, such as gypsum drywall</h2>
+<p>Besides the main categories, the Construction Industry Licensing Board offers certified specialty licenses for narrower trades. The list includes specialty structure (such as aluminum enclosures and door and window installation), gypsum drywall, swimming pool specialties, marine, glass and glazing, tower, building demolition, irrigation and industrial facilities. A gypsum drywall specialty contractor installs drywall and the metal framing and accessories that go with it, including non-load-bearing metal studs. Specialty applicants follow the same application, exam and insurance process as other certified contractors.</p>
+<h2>Changes to local licensing since 2021</h2>
+<p>Florida has moved contractor licensing away from cities and counties in several steps:</p>
+<ul>
+<li><b>2021:</b> HB 735 preempted local licensing of trades outside the state’s categories, such as painting, cabinetry and ornamental iron installation.</li>
+<li><b>2023:</b> HB 1383 (Chapter 2023-271) told the board to create more certified specialty categories and listed job scopes that local governments may not license, including painting, flooring, cabinetry, interior remodeling that needs no state-licensed task, driveway and tennis court installation, handyman services, and decorative stone, tile, marble, granite or terrazzo installation.</li>
+<li><b>July 1, 2025:</b> local governments may only license specialty trades that substantially correspond to a specialty license offered by the state board, and may not require a local or state license to get a permit for work that does not correspond to a state license type. Holders of former local specialty licenses can apply for the matching state certified license.</li>
+</ul>
+<p>In practice, a painter or flooring installer no longer needs a county license in Florida, while work in a state category, from roofing to drywall, needs the right state or matching local license.</p>
 """,
         "costs": [["General and building contractors", "$300,000", "$50,000"], ["All other categories", "$100,000", "$25,000"]],
         "costs_head": ["Category", "Public liability", "Property damage"],
         "links": [("DBPR: construction industry FAQs", "https://www2.myfloridalicense.com/construction-industry/faqs/"),
-                  ("Florida Statutes 489.103: exemptions", "https://www.flsenate.gov/Laws/Statutes/2025/489.103")],
+                  ("Florida Statutes 489.103: exemptions", "https://www.flsenate.gov/Laws/Statutes/2025/489.103"),
+                  ("DBPR: construction industry hot topics (local licensing changes)", "https://www2.myfloridalicense.com/construction-industry/hot-topics/"),
+                  ("Chapter 2023-271, Laws of Florida (HB 1383)", "https://laws.flrules.org/2023/271")],
     },
     {
         "code": "NY", "slug": "new-york", "name": "New York", "agency": "Local: NYC DCWP and DOB, counties",
