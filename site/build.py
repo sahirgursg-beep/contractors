@@ -316,6 +316,7 @@ else{{o.className='result no';o.textContent='Over the limit: not small under NAI
 <h2>Other codes in {g} · {e(GROUPS[g])}</h2>
 <div class="tablewrap"><table><thead><tr><th>NAICS</th><th>Industry</th><th class="num">Size standard</th></tr></thead><tbody>{sib_rows}</tbody></table></div>
 <p class="note">Source: U.S. Small Business Administration, Table of Small Business Size Standards (13 CFR 121.201), effective {eff}. Size is determined under 13 CFR 121.104 (receipts) and 121.103 (affiliation). Confirm with SBA before relying on it for a bid.</p>
+<p><a href="/federal-bids/">Open federal construction bids</a> · <a href="/guides/sam-gov-registration-for-contractors/">Register in SAM.gov</a> · <a href="/guides/how-to-bid-federal-construction-contracts/">How to bid federal construction contracts</a> · <a href="/guides/federal-construction-bonds-miller-act/">Miller Act bonds</a></p>
 </div></section>"""
         pages[f"/naics/{code}/"] = page(f"/naics/{code}/", f"NAICS {code} size standard: {v} | {r['title']} | ContractorRules",
             f"SBA small business size standard for NAICS {code} ({r['title']}): {v} in {basis}. Check a business in seconds.", body, "naics")
@@ -345,6 +346,7 @@ else{{o.className='result no';o.textContent='Over the limit: not small under NAI
 <p class="note">Last checked against these sources on {chk}. This page is general information, not legal advice. Rules and fees change; confirm with the agency before you bid or sign a contract.</p>
 {bidline}
 <h2>Other states</h2><p>{others}</p>
+<p><a href="/guides/contractor-license-vs-registration-vs-permit/">License vs registration vs permit: what is the difference?</a> · <a href="/guides/how-to-bid-federal-construction-contracts/">Bidding on federal construction work</a></p>
 </div></div></section>'''
         ARTICLES[f"/state/{g['slug']}/license/"] = {"title": f"{g['name']} contractor license requirements", "desc": g["answer"],
                                                       "reviewed": CHECKED, "sources": g["links"]}
