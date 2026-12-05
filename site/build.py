@@ -189,13 +189,13 @@ def build():
         "/naics/construction/": {
             "name": "SBA small business size standards for construction NAICS codes",
             "description": "U.S. Small Business Administration size standards for every construction NAICS code in sectors 236, 237 and 238: the average annual receipts or employee limit that decides whether a contractor counts as a small business for federal contracts.",
-            "sources": [state["source"]], "spatialCoverage": "United States", "dateModified": state["effective"],
+            "sources": [state["source"]], "license": seo.PD_US, "spatialCoverage": "United States", "dateModified": state["effective"],
             "keywords": ["SBA size standards", "NAICS 236", "NAICS 237", "NAICS 238", "small business"],
             "variableMeasured": ["Average annual receipts (million USD)", "Number of employees"]},
         "/federal-bids/": {
             "name": "Open federal construction contract opportunities by state and NAICS code",
             "description": "Open construction solicitations and presolicitations posted on SAM.gov by U.S. federal agencies, with agency, place of performance, NAICS code, set-aside type and response deadline, refreshed twice a day.",
-            "sources": ["https://sam.gov/"], "spatialCoverage": "United States",
+            "sources": ["https://sam.gov/"], "license": seo.PD_US, "spatialCoverage": "United States",
             "dateModified": (opp.get("updated_at") or "")[:10],
             "keywords": ["federal construction bids", "SAM.gov", "contract opportunities", "set-aside"]},
     })
