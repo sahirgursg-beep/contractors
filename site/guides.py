@@ -120,6 +120,53 @@ GUIDES = [
                     ("FAR 28.102-2: amount required", "https://www.acquisition.gov/far/28.102-2"),
                     ("Treasury: Surety bonds, Circular 570", "https://www.fiscal.treasury.gov/surety-bonds/")],
     },
+    {
+        "slug": "contractor-license-reciprocity-by-state",
+        "title": "Contractor license reciprocity: which states waive the trade exam",
+        "short": "License reciprocity by state",
+        "reviewed": "2026-12-07",
+        "desc": "Which state contractor boards waive their trade exam for contractors licensed in another state, which accept the NASCLA commercial exam, and what you still have to do in the new state.",
+        "tool": ("/state/", "Check the rules in the state you are moving into"),
+        "body": """
+<p>No state lets you work on another state’s contractor license. What contractors call “reciprocity” is almost always narrower: the new state’s board agrees to waive its <b>trade exam</b> because you already passed an equivalent one at home. You still apply for a license there, and you still meet everything else the state asks for.</p>
+<h2>What reciprocity does and does not waive</h2>
+<ul><li><b>Waived:</b> the trade (technical) exam, for classifications the two boards have matched.</li>
+<li><b>Not waived:</b> the state’s business and law exam (California, Louisiana, Tennessee, South Carolina and Arizona all keep it), the license application and fees, the license bond, insurance, financial requirements and any local registration.</li>
+<li><b>Usually required:</b> a license verification form or letter completed by your home board, an active license in good standing, and no recent discipline. A license you got by grandfathering or by an earlier waiver often does not count.</li></ul>
+<h2>Trade exam waivers by state</h2>
+<div class="tablewrap"><table><thead><tr><th>State board</th><th>Waives its trade exam for licenses from</th><th>Conditions and notes</th></tr></thead><tbody>
+<tr><td>California (CSLB)</td><td>Arizona, Louisiana, Mississippi, Nevada, North Carolina, in matched classifications</td><td>Law and business exam still required; CSLB can still require the trade exam. Since April 25, 2025, an out-of-state general builder who passed the NASCLA Commercial General Building exam and held a license in good standing for 5 years or more can get the B trade exam waived.</td></tr>
+<tr><td>Louisiana (LSLBC)</td><td>Boards in Alabama, Arkansas, California, Florida, Georgia, Kentucky (electrical), Mississippi, Nevada, North Carolina, Ohio (some trades), South Carolina, Tennessee, Texas (electrical), Utah; coverage differs by board</td><td>Only the trade exam is waived. No discipline by the home board in the last 3 years; California and Florida licenses need 5 years without sanctions, Nevada 4 years.</td></tr>
+<tr><td>Georgia (Residential and General Contractors)</td><td>Louisiana and Mississippi for unlimited commercial general contractors and residential basic contractors</td><td>The board has paused reciprocity applications from North Carolina and Tennessee. Residential applicants need an active license held for the past 3 years, obtained by exam, with no board penalty in that time.</td></tr>
+<tr><td>Tennessee (Board for Licensing Contractors)</td><td>Agencies in Alabama (except plumbing), Arkansas (general), Georgia (commercial), Louisiana, Mississippi, North Carolina and other participating states</td><td>Trade exam only; the Tennessee Business and Law exam is not waived. Your home board completes Tennessee’s license verification form.</td></tr>
+<tr><td>South Carolina (Contractor’s Licensing Board)</td><td>Alabama, Georgia, Louisiana, Mississippi, North Carolina, Ohio, Tennessee, Texas and Utah, for listed exams only</td><td>Business Management and Law exam required for everyone. Grandfathered or waived licenses do not qualify. The board’s published list is dated February 2019; confirm before applying.</td></tr>
+<tr><td>North Carolina (NCLBGC)</td><td>States with comparable licensing that offer the same to North Carolina (G.S. 87-15.1)</td><td>The other state’s board completes North Carolina’s examination waiver form. The board also accepts the NASCLA exam for building and residential classifications.</td></tr>
+<tr><td>Arizona (ROC)</td><td>Any state, for a classification the Registrar considers equivalent</td><td>No list of partner states: the waiver is decided on the application. The Statutes and Rules course and exam is not waived.</td></tr>
+<tr><td>Nevada (NSCB)</td><td>States the board has found substantially equivalent (licensure by endorsement)</td><td>The board may waive the trade exam and the experience certification.</td></tr>
+</tbody></table></div>
+<h2>The NASCLA commercial exam: one exam, many states</h2>
+<p>The National Association of State Contractors Licensing Agencies (NASCLA) runs an accredited Commercial Building exam that 20 agencies accept in place of their own trade exam, including Alabama, Arizona (B-1 and B-2, exam taken within the past 2 years), Arkansas, California (see above), Florida (state business, finance and building code portions still required), Georgia, Louisiana, Mississippi, Nevada, New Mexico, North Carolina, Oregon, South Carolina, Tennessee, Utah, Virginia and West Virginia. If you expect to work in several of these states, taking the NASCLA exam once can be simpler than chasing bilateral agreements.</p>
+<h2>States with no state general contractor license</h2>
+<p>Texas, Illinois, Ohio, Colorado and several other states do not license general contractors statewide, so there is nothing to reciprocate: you check city or county rules and any state trade licenses instead. Our <a href="/state/">state guides</a> list who licenses what in each state.</p>
+<h2>How to apply</h2>
+<ol><li>Find the target board’s reciprocity or exam waiver form and the classification that matches yours.</li>
+<li>Ask your home board to complete the verification part. Many charge a fee; Louisiana’s is $85 per request.</li>
+<li>Schedule the target state’s business and law exam.</li>
+<li>Submit the license application with the verification, bond, insurance and financial documents the state requires.</li></ol>
+""",
+        "sources": [("CSLB: Reciprocity requirements", "https://www.cslb.ca.gov/Contractors/Applicants/Reciprocity/Reciprocity_Requirements.aspx"),
+                    ("CSLB Industry Bulletin 25-02: NASCLA reciprocity (April 25, 2025)", "https://www.cslb.ca.gov/Resources/IndustryBulletins/2025/Reciprocity%20Bulletin.FINAL.pdf"),
+                    ("LSLBC: Reciprocity agreements with other state boards", "https://lslbc.louisiana.gov/?p=6332"),
+                    ("LSLBC: Verification of license request", "https://www.lslbc.louisiana.gov/wp-content/uploads/Verification_Request.pdf"),
+                    ("Georgia Secretary of State: Residential and General Contractors FAQ", "https://sos.ga.gov/page/residential-and-general-contractors-faqs"),
+                    ("Georgia: General contractor reciprocity application", "https://sos.ga.gov/sites/default/files/forms/49%20App%20-Reciprocity%20-Commercial%20General%20Contractor,%20Individual.pdf"),
+                    ("Tennessee Board for Licensing Contractors: How to become a licensed contractor", "https://tn.gov/commerce/regboards/contractor/how-to-become-a-licensed-contractor.html"),
+                    ("South Carolina LLR: Reciprocity/waiver agreements", "https://llr.sc.gov/clb/PDFFILES/WAIVER%20AGREEMENTS.pdf"),
+                    ("N.C. Gen. Stat. 87-15.1: Reciprocity of licensing", "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_87/GS_87-15.1.pdf"),
+                    ("Ariz. Admin. Code R4-9-106: Examinations", "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R4-9-106"),
+                    ("Nevada NAC 624.615: Licensure in another state", "https://www.law.cornell.edu/regulations/nevada/NAC-624-615"),
+                    ("NASCLA: Participating agencies", "https://www.nascla.org/page/ParticipatingAgencies")],
+    },
 ]
 
 
@@ -139,7 +186,7 @@ def build(pages, page, intro):
         body += f"""<section><div class="wrap prose">{g["body"]}
 <p><a class="btn" href="{g["tool"][0]}">{e(g["tool"][1])}</a></p>
 <h2>Sources</h2><ul>{src}</ul>
-<p class="note">Written and reviewed by <a href="https://sahirgur.com/" rel="author">Sahir Gür</a>, editor (<a href="/editorial-policy/">editorial policy</a>). Last reviewed {REVIEWED}. General information, not legal advice.</p>
+<p class="note">Written and reviewed by <a href="https://sahirgur.com/" rel="author">Sahir Gür</a>, editor (<a href="/editorial-policy/">editorial policy</a>). Last reviewed {g.get('reviewed', REVIEWED)}. General information, not legal advice.</p>
 <h2>More guides</h2><ul>{more}</ul></div></section>"""
         pages[u] = page(u, f"{g['title']} | ContractorRules", g["desc"], body, "guides")
     return GUIDES
