@@ -123,6 +123,13 @@ def load_bids():
         if dl and dl < today:
             continue
         bids.append(n)
+    # SAM.gov posts each amendment as a new notice: show only the latest one per solicitation
+    latest = {}
+    for n in bids:
+        key = (n.get("solicitationNumber") or "").strip().upper() or ((n.get("title") or "").strip().lower(), n.get("fullParentPathName"))
+        if key not in latest or (n.get("postedDate") or "") > (latest[key].get("postedDate") or ""):
+            latest[key] = n
+    bids = list(latest.values())
     bids.sort(key=lambda n: ((n.get("responseDeadLine") or "9999")[:10], n.get("title") or ""))
     st = DATA / "opportunities" / "state.json"
     return bids, (json.loads(st.read_text()) if st.exists() else None)
@@ -153,13 +160,13 @@ def bid_rows(bids):
         out.append(f'<tr data-s="{e(n.get("state") or "")}" data-n="{e(n.get("naicsCode") or "")}" data-a="{e(setaside(n))}">'
                    f'<td><a href="{e(n.get("uiLink") or "#")}" rel="noopener">{e(n.get("title") or "Untitled")}</a>'
                    f'<div class="note">{e(agency(n))} · {e(n.get("type") or "")}</div></td>'
-                   f'<td class="code"><a href="/naics/{e(n.get("naicsCode") or "")}/">{e(n.get("naicsCode") or "")}</a></td><td>{e(place)}</td>'
-                   f'<td>{e(setaside(n))}</td><td class="num">{human(dl) if dl else "–"}</td></tr>')
+                   f'<td class="code" data-l="NAICS"><a href="/naics/{e(n.get("naicsCode") or "")}/">{e(n.get("naicsCode") or "")}</a></td><td data-l="Place">{e(place)}</td>'
+                   f'<td data-l="Set-aside">{e(setaside(n))}</td><td class="num" data-l="Responses due">{human(dl) if dl else "–"}</td></tr>')
     return "".join(out)
 
 
 def bids_table(bids, filters=True):
-    head = '<div class="tablewrap"><table><thead><tr><th>Notice</th><th>NAICS</th><th>Place of performance</th><th>Set-aside</th><th class="num">Responses due</th></tr></thead><tbody>'
+    head = '<div class="tablewrap"><table class="bids"><thead><tr><th>Notice</th><th>NAICS</th><th>Place of performance</th><th>Set-aside</th><th class="num">Responses due</th></tr></thead><tbody>'
     f = ""
     if filters and bids:
         states = sorted({n.get("state") for n in bids if n.get("state")})
