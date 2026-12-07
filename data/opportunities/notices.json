@@ -1,5 +1,24 @@
 [
 {
+"noticeId": "0108d2b54266485a8e339159d389e685",
+"title": "REPLACEMENT OF HVAC UNITS FOR B606, CFAC",
+"solicitationNumber": "N40084-27-Q-4004",
+"fullParentPathName": "DEPT OF DEFENSE.DEPT OF THE NAVY.NAVFAC.NAVFAC PACIFIC CMD.NAVFAC FAR EAST.NAVFACSYSCOM FAR EAST",
+"postedDate": "2026-12-06",
+"type": "Solicitation",
+"baseType": "Solicitation",
+"typeOfSetAside": "NONE",
+"typeOfSetAsideDescription": "No Set aside used",
+"responseDeadLine": "2026-12-22T14:00:00+09:00",
+"naicsCode": "238220",
+"classificationCode": "Z2AA",
+"active": "Yes",
+"archiveDate": "2027-01-06",
+"uiLink": "https://sam.gov/workspace/contract/opp/0108d2b54266485a8e339159d389e685/view",
+"state": "KR-48",
+"city": "CHANGWON"
+},
+{
 "noticeId": "fdec74ba6a10424f868a504c2b8a9348",
 "title": "Enterprise Dredge Delivery Center (EDDC) Scope Dredge to Budget (SDtB) Shallow Draft Maintenance Dredging - Galveston District",
 "solicitationNumber": "W912PM27RA008",
