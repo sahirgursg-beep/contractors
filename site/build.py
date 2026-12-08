@@ -366,7 +366,9 @@ else{{o.className='result no';o.textContent='Over the limit: not small under NAI
     sa = sum(1 for n in bids if setaside(n) != "None")
     codes_js = json.dumps([[r["naics"], r["title"], std(r)[0]] for r in main], separators=(",", ":"))
     bid_stat = (f'<a href="/federal-bids/"><span class="sl">Open federal construction bids</span><span class="sv">{len(bids):,}<i class="mark"></i></span>'
-                f'<span class="sn">{sa:,} set aside for small businesses</span></a>' if bids else
+                f'<span class="sn">{sa:,} set aside for small businesses'
+                + (f' · updated {human(bstate["updated_at"][:10])}' if bstate and bstate.get("updated_at") else "")
+                + '</span></a>' if bids else
                 '<a href="/federal-bids/"><span class="sl">Open federal construction bids</span><span class="sv">Updating<i class="mark"></i></span><span class="sn">from SAM.gov, twice a day</span></a>')
     body = f"""<section class="intro hero"><div class="wrap">
 <h1>The rules for construction contractors, in one place</h1>
