@@ -458,14 +458,32 @@ GUIDES += [
         "body": """
 <h2>Electrical and plumbing: state licenses</h2>
 <p>The State Electrical Board and State Plumbing Board, part of the Department of Regulatory Agencies (DORA), license electricians and plumbers and register electrical and plumbing contractors. These licenses are required wherever you work in the state.</p>
+<p>A state license does not replace local registration. The Pikes Peak Regional Building Department, for example, requires state-licensed electrical and plumbing contractors to register with it before working in its area, and Denver requires plumbing contractors to renew their state contractor and master plumber cards with DORA before renewing the Denver license.</p>
 <h2>General contractors: local licenses</h2>
-<p>Denver, Colorado Springs, Aurora, Fort Collins and other cities and counties run their own contractor licensing. Many use classes based on the size and type of building (often Class A, B and C) and require passing an ICC exam. In Denver, for example, a contractor needs a supervisor certificate, or must employ someone who has one, before getting a contractor license. Check the rules in each jurisdiction where you will pull permits.</p>
+<p>Colorado has no statewide general contractor license. Cities, counties and regional building departments license general contractors, so you need a license from each jurisdiction where you pull permits. Most use three building classes plus specialty classes:</p>
+<ul><li><b>Class A:</b> unlimited general building, including large commercial work.</li><li><b>Class B:</b> limited commercial building.</li><li><b>Class C:</b> residential construction.</li><li><b>Class D or specialty:</b> single trades such as roofing or mechanical (HVAC).</li></ul>
+<p>Classes A, B and C usually require passing the matching ICC National Standard exam: F11 (or the newer G11) for Class A, F12 or G12 for Class B, and F13 or G13 for Class C. Mechanical licenses often require the G29 Master Mechanical exam.</p>
+<h2>Examples of local fees</h2>
+{local}
+<p class="note">Fees as published by each jurisdiction; a dash means the class is not listed in that source. Denver licenses are renewed every one to three years, depending on the license type.</p>
+<h2>Denver</h2>
+<p>The first step is a supervisor certificate: you must hold one, or employ someone who does, before Denver will issue a contractor license. A Colorado electrical or plumbing license can take the place of a supervisor certificate for those trades. Denver does not accept contractor licenses or certificates from other counties or states.</p>
+<h2>Reciprocity between Colorado jurisdictions</h2>
+<p>Some cities accept a license from another Colorado jurisdiction in place of their own exam. Thornton, for example, lists reciprocity with Arvada, Loveland, Grand Junction, Park County, the Pikes Peak Regional Building Department (Colorado Springs), Sterling and Wheat Ridge, and Centennial accepts a current Denver or Aurora license as proof for its Class A, B and C licenses. Check each city's list before you apply; Denver accepts none.</p>
 <h2>Statewide requirements for every contractor</h2>
 <ul><li>Register your business with the Colorado Secretary of State.</li><li>Employers must carry workers’ compensation insurance.</li></ul>
 """,
+        "checked": "2026-12-08",
+        "local": [["Boulder County", "$350", "$300", "$250", "Roofing $150, residential mechanical $175"],
+                  ["Centennial", "$255", "$155", "$105", "–"],
+                  ["Englewood", "$225", "–", "–", "–"]],
         "costs": [],
         "links": [("Denver: contractor licensing", "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Contractor-Licensing"),
-                  ("Colorado DORA: Division of Professions and Occupations", "https://dpo.colorado.gov/")],
+                  ("Colorado DORA: Division of Professions and Occupations", "https://dpo.colorado.gov/"),
+                  ("Boulder County: contractor license (fees by class)", "https://bouldercounty.gov/property-and-land/land-use/building/building-publications/contractor-license-b60/"),
+                  ("Centennial: contractor license classes and fees", "https://www.centennialco.gov/files/sharedassets/public/v/8/documents/building/contractor-license-classification-and-fee-schedule-ada.pdf"),
+                  ("Thornton: contractor license packet (reciprocity, ICC exams)", "https://www.thorntonco.gov/media/file/contractor-license-packet"),
+                  ("El Paso County: Pikes Peak Regional Building Department licensing", "https://bocc.elpasoco.com/volunteer-old-draft/pikes-peak-regional-building-department-licensing-committee/")],
     },
     {
         "code": "SC", "slug": "south-carolina", "name": "South Carolina", "agency": "Contractor’s Licensing Board and Residential Builders Commission (LLR)",
@@ -656,3 +674,5 @@ GUIDES += [
 
 for g in GUIDES:
     g["body"] = g["body"].replace("{costs}", T(g.get("costs_head", ["Item", "Amount"]), g["costs"]) if g["costs"] else "")
+    if g.get("local"):
+        g["body"] = g["body"].replace("{local}", T(["Jurisdiction", "Class A", "Class B", "Class C", "Other classes"], g["local"]))

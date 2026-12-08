@@ -350,13 +350,13 @@ else{{o.className='result no';o.textContent='Over the limit: not small under NAI
         body += f'''<section><div class="wrap grid facts">{facts}</div></section>
 <section style="padding-top:0"><div class="wrap"><div class="prose">{g["body"]}
 <h2>Official sources</h2><ul>{links}</ul>
-<p class="note">Last checked against these sources on {chk}. This page is general information, not legal advice. Rules and fees change; confirm with the agency before you bid or sign a contract.</p>
+<p class="note">Last checked against these sources on {human(g.get("checked", CHECKED))}. This page is general information, not legal advice. Rules and fees change; confirm with the agency before you bid or sign a contract.</p>
 {bidline}
 <h2>Other states</h2><p>{others}</p>
 <p><a href="/guides/contractor-license-reciprocity-by-state/">Licensed in another state? Reciprocity and trade exam waivers</a> · <a href="/guides/contractor-license-vs-registration-vs-permit/">License vs registration vs permit: what is the difference?</a> · <a href="/guides/how-to-bid-federal-construction-contracts/">Bidding on federal construction work</a></p>
 </div></div></section>'''
         ARTICLES[f"/state/{g['slug']}/license/"] = {"title": f"{g['name']} contractor license requirements", "desc": g["answer"],
-                                                      "reviewed": CHECKED, "sources": g["links"]}
+                                                      "reviewed": g.get("checked", CHECKED), "sources": g["links"]}
         pages[f"/state/{g['slug']}/license/"] = page(f"/state/{g['slug']}/license/",
             f"{g['name']} contractor license requirements ({CHECKED[:4]}) | ContractorRules", g["answer"][:155], body, "lic")
 
