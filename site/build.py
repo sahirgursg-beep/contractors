@@ -7,6 +7,7 @@ import html, json, shutil
 import guides, seo
 from datetime import date, datetime
 from pathlib import Path
+import seo_len
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, SRC, DIST = ROOT / "data", ROOT / "site", ROOT / "dist"
@@ -48,6 +49,7 @@ DATASETS, ARTICLES = {}, {}  # path -> schema.org fields (filled in build())
 
 
 def page(path, title, desc, body, current="", extra=""):
+    title, desc = seo_len.short_title(title), seo_len.short_desc(desc)
     nav = [("/federal-bids/", "Federal bids", "bids"), ("/state/", "State licenses", "lic"), ("/naics/construction/", "NAICS size standards", "naics"), ("/guides/", "Guides", "guides"), ("/about/", "About the data", "about")]
     links = "".join(f'<a href="{h}"{" aria-current=page" if k == current else ""}>{t}</a>' for h, t, k in nav)
     robots = "" if INDEX else '<meta name="robots" content="noindex">\n'
