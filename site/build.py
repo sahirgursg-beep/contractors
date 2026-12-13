@@ -154,6 +154,14 @@ def setaside(n):
     return d.replace(" (FAR 19.5)", "").replace(" (FAR 19.8)", "").replace(" (FAR 19.13)", "").replace(" (FAR 19.14)", "").replace(" (FAR 19.15)", "") or "None"
 
 
+CODE_PAGES = set()  # NAICS codes that have their own page (filled in build())
+
+
+def naics_cell(code):
+    """Notices sometimes carry a 2- to 5-digit code or a code outside construction: those have no page to link to."""
+    return f'<a href="/naics/{e(code)}/">{e(code)}</a>' if code in CODE_PAGES else e(code)
+
+
 def bid_rows(bids):
     out = []
     for n in bids:
@@ -162,7 +170,7 @@ def bid_rows(bids):
         out.append(f'<tr data-s="{e(n.get("state") or "")}" data-n="{e(n.get("naicsCode") or "")}" data-a="{e(setaside(n))}">'
                    f'<td><a href="{e(n.get("uiLink") or "#")}" rel="noopener">{e(n.get("title") or "Untitled")}</a>'
                    f'<div class="note">{e(agency(n))} · {e(n.get("type") or "")}</div></td>'
-                   f'<td class="code" data-l="NAICS"><a href="/naics/{e(n.get("naicsCode") or "")}/">{e(n.get("naicsCode") or "")}</a></td><td data-l="Place">{e(place)}</td>'
+                   f'<td class="code" data-l="NAICS">{naics_cell(n.get("naicsCode") or "")}</td><td data-l="Place">{e(place)}</td>'
                    f'<td data-l="Set-aside">{e(setaside(n))}</td><td class="num" data-l="Responses due">{human(dl) if dl else "–"}</td></tr>')
     return "".join(out)
 
@@ -210,6 +218,7 @@ def build():
     })
     con = [r for r in rows if r["naics"].startswith("23")]
     main = [r for r in con if not r["exception"]]
+    CODE_PAGES.update(r["naics"] for r in main)
     exc = {r["naics"]: [x for x in con if x["exception"] and x["naics"] == r["naics"]] for r in main}
 
     if DIST.exists():
