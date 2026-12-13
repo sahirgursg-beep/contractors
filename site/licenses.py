@@ -119,7 +119,7 @@ GUIDES = [
     {
         "code": "NY", "slug": "new-york", "name": "New York", "agency": "Local: NYC DCWP and DOB, counties",
         "answer": "New York State has no general contractor license. Licensing is local, and New York City is the strictest: residential work over $200 needs a Home Improvement Contractor license.",
-        "facts": [("State GC license", "None"), ("NYC license needed over", "$200"), ("NYC bond or trust fund", "$20,000 / $200"), ("NYC exam fee", "$50")],
+        "facts": [("State GC license", "None"), ("NYC license needed over", "$200"), ("NYC bond or trust fund", "$20,000 / $200"), ("NYC license fee", "$50–$250")],
         "body": """
 <h2>New York City</h2>
 <p>Contractors in the five boroughs may need two separate credentials from two city agencies.</p>
@@ -127,7 +127,7 @@ GUIDES = [
 <p>The Department of Consumer and Worker Protection (DCWP) issues this license. You need it for construction, repair, remodeling or other home improvement work on residential land or buildings when the job is over $200. That includes work such as patios, porches, sidewalks, swimming pools and terraces.</p>
 <p>To apply you need:</p>
 <ul>
-<li>A passing score on the Home Improvement exam ($50, covering two attempts)</li>
+<li>A passing score on the Home Improvement exam (two attempts are included in the license fee)</li>
 <li>Either enrollment in the DCWP Trust Fund ($200) or a $20,000 surety bond</li>
 <li>Fingerprints for the owners and officers</li>
 <li>An insurance certificate naming DCWP as certificate holder, and proof of workers' compensation coverage or an exemption</li>
@@ -142,8 +142,9 @@ GUIDES = [
 <h2>State-level requirements</h2>
 <p>The New York State Department of Labor licenses asbestos, crane and some other specialty work, and contractors on public works projects must register with it.</p>
 """,
-        "costs": [["Home Improvement exam (two attempts)", "$50"], ["Trust Fund enrollment, or", "$200"], ["Surety bond instead of the Trust Fund", "$20,000"],
-                  ["License fee, prorated by filing date", "$25–$100"], ["Renewal, every two years", "$100"]],
+        "costs": [["License fee, depending on the filing date", "$50–$250"], ["Trust Fund enrollment, or", "$200"], ["Surety bond instead of the Trust Fund", "$20,000"],
+                  ["Two more exam attempts, after two failed ones", "$50"]],
+        "checked": "2026-12-13",
         "costs_head": ["NYC Home Improvement Contractor costs", "Amount"],
         "links": [("NYC DCWP: Home Improvement Contractor license checklist", "https://www.nyc.gov/site/dca/businesses/license-checklist-home-improvement-contractor.page"),
                   ("NYC Business: Home Improvement Contractor license", "https://nyc-business.nyc.gov/nycbusiness/description/home-improvement-contractor-license"),

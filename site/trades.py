@@ -219,4 +219,89 @@ PAGES = [
                   ("DSPS: subject matter for Dwelling Contractor Qualifier courses", "https://dsps.wi.gov/Documents/DSPSDwellingContractorQualifierSubjectMatter.pdf"),
                   ("Wis. Stat. § 101.654", "https://docs.legis.wisconsin.gov/statutes/statutes/101/II/654")],
     },
+    {
+        "state": "new-york", "slug": "nyc-home-improvement-contractor-license", "h1": "NYC Home Improvement Contractor license",
+        "title": "NYC Home Improvement Contractor license: fees, exam and bond",
+        "answer": "Home improvement work on residential property in New York City needs a Home Improvement Contractor license from DCWP. The fee is $50 to $250 depending on when you file, plus a 30-question exam and a $200 Trust Fund enrollment or $20,000 bond.",
+        "facts": [("License fee", "$50–$250"), ("Exam", "30 questions"), ("Trust Fund or bond", "$200 / $20,000"), ("Expires", "Feb 28, odd years")],
+        "body": f"""
+<h2>Who needs it</h2>
+<p>Any person or business doing construction, repair, remodeling or other home improvement work on residential land or buildings in the five boroughs. The Department of Consumer and Worker Protection (DCWP) counts basements, driveways, fences, garages, landscaping, patios, porches, sidewalks, swimming pools and terraces. The license is required for jobs over $200.</p>
+<h2>License fee</h2>
+<p>Every license expires on February 28 of an odd-numbered year, so the fee depends on how much of the two-year period is left when you file.</p>
+{T(["When you file", "Fee", "License lasts up to"], [
+    ["March 1 to August 31, odd year", "$200", "24 months"],
+    ["September 1, odd year, to the end of February, even year", "$150", "18 months"],
+    ["March 1 to August 31, even year", "$100", "12 months"],
+    ["September 1, even year, to February 28, odd year", "$50, or $250", "6 months, or 30 months"],
+])}
+<p class="note">Paying by credit card adds a nonrefundable 2% convenience fee.</p>
+<h2>The Home Improvement exam</h2>
+<ul>
+<li><b>Who takes it.</b> One person: the sole proprietor, a general partner, or a corporate officer, principal, director, member or shareholder owning 10% or more of the stock.</li>
+<li><b>Format.</b> 30 questions; you need 21 correct to pass.</li>
+<li><b>Cost.</b> Two attempts are included in the license fee. After two failed attempts, $50 buys two more.</li>
+<li><b>Deadline.</b> You have 60 days to pass from the day your details appear in the exam scheduling system, which is 24 hours after DCWP processes a complete application and payment.</li>
+</ul>
+<p>The same people are fingerprinted. DCWP publishes a study guide in several languages.</p>
+<h2>Trust Fund or bond</h2>
+<p>You either enroll in the DCWP Home Improvement Contractor Trust Fund for $200, or file a $20,000 surety bond naming DCWP as certificate holder, with a receipt showing it is paid in full and runs to the end of the license period. Trust Fund participants do not pay again at renewal when the Fund held more than $2 million in July of the year before.</p>
+<h2>Documents to file</h2>
+<ul>
+<li>Basic license application.</li>
+<li>New York State sales tax ID, or the confirmation number of the application.</li>
+<li>Proof of the business address, and of the home address of each person listed.</li>
+<li>Workers’ compensation certificate naming DCWP as certificate holder, or a state Certificate of Attestation of Exemption. ACORD forms are not accepted.</li>
+<li>EPA lead certifications (RRP and Lead-Based Paint Activities), or a signed affirmation in place of one or both.</li>
+<li>Contractual Compliance Agreement: your contract form checked against DCWP’s checklist and model contract.</li>
+</ul>
+<p>Corporations, LLCs and partnerships must be registered and active with the New York Department of State. DCWP denies applications with documents missing.</p>
+<h2>Other permits you may need</h2>
+<p>Sidewalk work needs a permit from the Department of Transportation, many improvements need a Department of Buildings permit, and hauling your own construction waste needs a Class One Self Hauler registration from the Business Integrity Commission. To pull permits for some work you also need DOB general contractor registration; see the <a href="/state/new-york/license/">New York license guide</a>.</p>
+""",
+        "links": [("DCWP: Home Improvement Contractor license application checklist", "https://www.nyc.gov/site/dca/businesses/license-checklist-home-improvement-contractor.page"),
+                  ("NYC Business: Home Improvement Contractor license", "https://nyc-business.nyc.gov/nycbusiness/description/home-improvement-contractor-license"),
+                  ("NYC Department of Buildings: contractors", "https://www.nyc.gov/site/buildings/industry/contractors.page")],
+    },
+    {
+        "state": "texas", "slug": "handyman-license", "h1": "Texas handyman license",
+        "title": "Texas handyman license: what you can do without one",
+        "answer": "Texas has no handyman license. A handyman can do general repairs, carpentry, drywall, painting and flooring without a state license, but any electrical, plumbing or air conditioning work needs a state-licensed person, however small the job.",
+        "facts": [("State handyman license", "None"), ("Dollar limit on jobs", "None"), ("Electrical and A/C", "TDLR license"), ("Plumbing", "TSBPE license")],
+        "body": f"""
+<h2>The rule in one line</h2>
+<p>In many states a handyman is defined by the size of the job. In Texas the line is the trade. There is no state license for general contracting, remodeling, roofing, painting or handyman work, and no dollar limit on that work. Three trades are licensed by the state at any price.</p>
+{T(["Work", "State license"], [
+    ["General repairs, carpentry, drywall, painting, flooring, fences", "None"],
+    ["Roofing and remodeling", "None"],
+    ["Electrical", "Required: Texas Department of Licensing and Regulation (TDLR)"],
+    ["Air conditioning, refrigeration and heating", "Required: TDLR"],
+    ["Plumbing", "Required: Texas State Board of Plumbing Examiners (TSBPE)"],
+])}
+<h2>Electrical work</h2>
+<p>TDLR’s rule is short: anyone who performs electrical work in Texas must be licensed. Electrical work means any labor or material used in installing, maintaining or extending an electrical wiring system and the equipment attached to it. The exemptions are set out in section 1305.003 of the Occupations Code and TDLR lists them on its site; check that list before you take on anything electrical, because the definition is broad.</p>
+<h2>Air conditioning and heating</h2>
+<p>Contracting for air conditioning and refrigeration work needs a TDLR contractor license. Getting one is a long road for a handyman: 48 months of supervised experience in the past 72 months (or 36 months in the past 48 with a technician certification held for 12 months), an exam, a $115 application fee and commercial general liability insurance for as long as the license is active.</p>
+{T(["Insurance", "Class A", "Class B"], [
+    ["Per occurrence, property damage and bodily injury", "$300,000", "$100,000"],
+    ["Aggregate, property damage and bodily injury", "$600,000", "$200,000"],
+    ["Aggregate, products and completed operations", "$300,000", "$100,000"],
+])}
+<p class="note">Class B is limited to cooling systems of 25 tons and under and heating systems of 1.5 million BTU per hour and under. The license is valid for one year.</p>
+<h2>Plumbing</h2>
+<p>Plumbing is licensed by the TSBPE, and only a master plumber can contract for plumbing work directly. A handyman who is asked to do plumbing should bring in a licensed plumber.</p>
+<h2>What a Texas handyman still needs</h2>
+<ul>
+<li><b>City rules.</b> Many cities require contractors to register with the building department, and require permits for work beyond minor repairs. Each city runs its own process, so ask the permit office where the job is.</li>
+<li><b>Sales tax permit</b> from the Texas Comptroller.</li>
+<li><b>Insurance.</b> The state does not require it for unlicensed trades, but clients and cities often do.</li>
+</ul>
+<h2>How to check a licensed trade</h2>
+<p>Electricians and air conditioning contractors can be looked up in TDLR’s license search, and plumbers on the TSBPE site. Unlicensed electrical work can be reported to the local licensing authority where there is one, or to TDLR through its online complaint process.</p>
+""",
+        "links": [("TDLR: electricians, frequently asked questions", "https://www.tdlr.texas.gov/electricians/elecfaq.htm"),
+                  ("TDLR: apply for an air conditioning and refrigeration contractor license", "https://www.tdlr.texas.gov/acr/contractor-apply.htm"),
+                  ("Texas State Board of Plumbing Examiners", "https://tsbpe.texas.gov/"),
+                  ("TDLR: license search", "https://www.tdlr.texas.gov/LicenseSearch/")],
+    },
 ]
