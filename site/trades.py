@@ -272,7 +272,7 @@ PAGES = [
 <h2>The rule in one line</h2>
 <p>In many states a handyman is defined by the size of the job. In Texas the line is the trade. There is no state license for general contracting, remodeling, roofing, painting or handyman work, and no dollar limit on that work. Three trades are licensed by the state at any price.</p>
 {T(["Work", "State license"], [
-    ["General repairs, carpentry, drywall, painting, flooring, fences", "None"],
+    ["General repairs, carpentry, drywall, painting, flooring", "None"],
     ["Roofing and remodeling", "None"],
     ["Electrical", "Required: Texas Department of Licensing and Regulation (TDLR)"],
     ["Air conditioning, refrigeration and heating", "Required: TDLR"],
@@ -289,7 +289,7 @@ PAGES = [
 ])}
 <p class="note">Class B is limited to cooling systems of 25 tons and under and heating systems of 1.5 million BTU per hour and under. The license is valid for one year.</p>
 <h2>Plumbing</h2>
-<p>Plumbing is licensed by the TSBPE, and only a master plumber can contract for plumbing work directly. A handyman who is asked to do plumbing should bring in a licensed plumber.</p>
+<p>Plumbing is licensed by the TSBPE, and master plumbers can contract for plumbing work directly. A handyman who is asked to do plumbing should bring in a licensed plumber.</p>
 <h2>What a Texas handyman still needs</h2>
 <ul>
 <li><b>City rules.</b> Many cities require contractors to register with the building department, and require permits for work beyond minor repairs. Each city runs its own process, so ask the permit office where the job is.</li>
