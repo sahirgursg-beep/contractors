@@ -1,0 +1,222 @@
+"""State + trade license pages: one licence or registration explained in depth, under /state/<state>/<slug>/.
+
+Every figure comes from the issuing agency, its forms or the statute (see each page's links) and was
+checked on the page's `checked` date. Topics are chosen from what people search for on the site.
+"""
+from licenses import T
+
+CHECKED = "2026-12-13"
+
+PAGES = [
+    {
+        "state": "tennessee", "slug": "home-improvement-license", "h1": "Tennessee Home Improvement license",
+        "title": "Tennessee Home Improvement license: bond, fee and counties",
+        "answer": "In nine Tennessee counties, residential remodeling jobs from $3,000 to $24,999 need a Home Improvement license. There is no exam: you file a $10,000 bond, proof of insurance and a $250 fee.",
+        "facts": [("Job size", "$3,000–$24,999"), ("Exam", "None"), ("Bond", "$10,000"), ("Fee (2 years)", "$250")],
+        "body": f"""
+<h2>Where the license applies</h2>
+<p>The Home Improvement law applies only in the counties that adopted it: Bradley, Davidson, Hamilton, Haywood, Knox, Marion, Robertson, Rutherford and Shelby. In those counties you need the license for remodeling work on existing homes when the total cost, labor and materials included, is more than $3,000 and less than $25,000. It is required whether or not the job needs a building permit.</p>
+<p>From $25,000 up, in every county of the state, the job needs a <a href="/state/tennessee/license/">contractor’s license</a> instead.</p>
+<h2>Work the license covers</h2>
+<p>Repair, replacement, remodeling, alteration, conversion, modernization, improvement or addition to residential land or buildings. The Board’s examples include driveways, swimming pools, porches, garages, landscaping, fences, roofing and painting.</p>
+<h2>Work it does not cover</h2>
+<ul>
+<li><b>Electrical and plumbing.</b> These have their own rules. The state’s Limited Licensed Electrician (LLE) or Limited Licensed Plumber (LLP) license may apply, and local governments set their own requirements.</li>
+<li><b>HVAC.</b> A local government may regulate it. Where it does not, the Home Improvement license is required.</li>
+<li><b>Jobs of $25,000 or more</b>, which need a contractor’s license.</li>
+</ul>
+<p>A homeowner working on their own property does not need the license.</p>
+<h2>What you file</h2>
+{T(["Requirement", "Detail"], [
+    ["Exam", "None"],
+    ["Application fee", "$250 for a two-year license"],
+    ["Financial responsibility", "$10,000 surety bond, cash bond, property bond or irrevocable letter of credit"],
+    ["General liability insurance", "At least $100,000"],
+    ["Workers’ compensation", "For each employee, with Tennessee coverage"],
+    ["Business registration", "Corporations and LLCs must be registered with the Tennessee Secretary of State"],
+])}
+<p>You must operate under exactly the name on the license, which is the name on the bond. The bond or letter of credit cannot be released for one year.</p>
+<h2>Approval and renewal</h2>
+<p>The Board for Licensing Contractors approves every Home Improvement license. It meets in January, March, May, July, September and November, so allow for the meeting calendar when you plan your first job.</p>
+<p>The license runs for two years. The renewal fee is $200, and the Board asks for the renewal 90 days before the expiry date. A license that has been expired for more than 90 days cannot be renewed: you apply again with a new bond and insurance. Tell the Board within 30 days if the ownership or address of the business changes.</p>
+<p>Tennessee has no reciprocity with other states for the Home Improvement license.</p>
+""",
+        "links": [("Tennessee Board for Licensing Contractors: Home Improvement", "https://www.tn.gov/commerce/regboards/hi"),
+                  ("Home Improvement licensing requirements (counties and covered work)", "https://www.tn.gov/commerce/regboards/hi/home-improvement-licensing-requirements.html"),
+                  ("Application requirements and process", "https://www.tn.gov/commerce/regboards/hi/application-requirements-process.html"),
+                  ("License renewal", "https://www.tn.gov/commerce/regboards/hi/license-renewal.html")],
+    },
+    {
+        "state": "massachusetts", "slug": "home-improvement-contractor-registration", "h1": "Massachusetts Home Improvement Contractor (HIC) registration",
+        "title": "Massachusetts HIC registration: fees, Guaranty Fund and renewal",
+        "answer": "Contractors who work on existing owner-occupied homes of one to four units in Massachusetts must register as a Home Improvement Contractor. It costs $150 plus a Guaranty Fund payment of $100 to $500, with no exam.",
+        "facts": [("Registration fee", "$150"), ("Guaranty Fund", "$100–$500"), ("Renewal", "$100 / 2 years"), ("Exam", "None")],
+        "body": f"""
+<h2>Who has to register</h2>
+<p>Any contractor, subcontractor, partnership or corporation that solicits, bids on or performs contracting work on an existing, owner-occupied residential property with one to four units. Registration is with the Office of Consumer Affairs and Business Regulation, online through the MA Contractor Hub.</p>
+<p>The HIC law does not cover new construction, buildings with more than four units, or investment, vacation and second homes.</p>
+<h2>What it costs</h2>
+{T(["Fee", "Amount"], [
+    ["Registration fee", "$150"],
+    ["Guaranty Fund payment, 0 to 3 employees", "$100"],
+    ["Guaranty Fund payment, 4 to 10 employees", "$200"],
+    ["Guaranty Fund payment, 11 to 30 employees", "$300"],
+    ["Guaranty Fund payment, more than 30 employees", "$500"],
+    ["Renewal, every two years", "$100"],
+])}
+<p>The Guaranty Fund payment is separate from the registration fee and mandatory. If you let the registration expire you have to apply again and pay both the $150 fee and the Guaranty Fund payment, and you may not be able to pull municipal permits in the meantime. The state suggests starting a renewal 30 to 60 days before the expiry date.</p>
+<h2>Rules that come with registration</h2>
+<ul>
+<li><b>Written contract.</b> Required for work estimated at $1,000 or more.</li>
+<li><b>Deposit.</b> Before work starts you may not take more than one-third of the contract price, or the actual cost of special-order materials if that is greater.</li>
+<li><b>Final payment.</b> You may not demand it until the contract is completed to both parties’ satisfaction.</li>
+</ul>
+<p>Operating without a registration is a violation of the Home Improvement Contractor law (M.G.L. c. 142A), and after a hearing the state can reprimand, suspend, revoke or fine.</p>
+<h2>What the Guaranty Fund is</h2>
+<p>A fund of last resort for homeowners. An owner who wins in arbitration or court against a registered contractor and is not paid can claim up to $25,000 of actual losses. Customers of unregistered contractors have no access to it, which is one reason owners check the registration first.</p>
+<h2>HIC registration is not a Construction Supervisor License</h2>
+<p>Registration involves no exam and does not show competence in a trade. Structural work that needs a permit, such as a deck or an addition, also needs a Construction Supervisor License (CSL), which has experience and exam requirements. A kitchen renovation can need both, though not necessarily held by the same person. See the <a href="/state/massachusetts/license/">Massachusetts license guide</a> for how the two fit together.</p>
+""",
+        "links": [("Mass.gov: Home Improvement Contractor registration and renewal", "https://www.mass.gov/info-details/home-improvement-contractor-registration-and-renewal"),
+                  ("Mass.gov: do I need to register as a Home Improvement Contractor?", "https://www.mass.gov/info-details/hic-contractor-resources"),
+                  ("Mass.gov: renew your HIC registration", "https://www.mass.gov/how-to/renew-your-home-improvement-contractor-registration"),
+                  ("Mass.gov: MA Contractor Hub", "https://www.mass.gov/info-details/ma-contractor-hub"),
+                  ("M.G.L. c. 142A, § 11 (registration and fund fees)", "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter142A/Section11")],
+    },
+    {
+        "state": "michigan", "slug": "residential-builder-license", "h1": "Michigan Residential Builder license",
+        "title": "Michigan Residential Builder license: course, exam and fees",
+        "answer": "Michigan requires a Residential Builder or Maintenance & Alteration Contractor license for residential jobs of $600 or more. You need 60 hours of prelicensure education, a $195 application and a passing score on the PSI exam.",
+        "facts": [("License needed from", "$600"), ("Prelicensure course", "60 hours"), ("Application fee", "$195"), ("Renewal fee", "$150")],
+        "body": f"""
+<h2>Which license you need</h2>
+<ul>
+<li><b>Residential Builder.</b> New homes and any residential construction, remodeling or repair.</li>
+<li><b>Maintenance &amp; Alteration (M&amp;A) Contractor.</b> Limited to the trades listed on the license, such as roofing, siding, carpentry or basement waterproofing.</li>
+</ul>
+<p>Both are issued by the Department of Licensing and Regulatory Affairs (LARA). Commercial general contracting has no state license in Michigan.</p>
+<h2>The $600 rule</h2>
+<p>The law exempts a single undertaking where the total contract price for labor, material and everything else is less than $600. The exemption does not apply when the work is only part of a larger job, or when a job is split into contracts under $600 to get around the law.</p>
+<h2>Is there a handyman license in Michigan?</h2>
+<p>No. A handyman falls under the same rule as any other residential contractor: under $600 for the whole job, no license is needed; from $600 up, you need a Residential Builder license or an M&amp;A license that lists the trade you are doing. Electrical, plumbing and mechanical work need their own trade licenses at any price.</p>
+<h2>Who else is exempt</h2>
+<ul>
+<li>An owner working on a structure for their own use and occupancy.</li>
+<li>An owner of rental property, for maintenance and alteration of that property.</li>
+<li>A person who works only under contract with a licensed builder or M&amp;A contractor, and does not sell.</li>
+<li>Licensed electrical, plumbing and mechanical contractors, for the work their own license covers.</li>
+</ul>
+<h2>How to get licensed</h2>
+<ol>
+<li><b>Complete 60 hours of approved prelicensure education</b> before you apply.</li>
+<li><b>Apply to LARA</b> with the $195 fee. Applicants must be of good moral character.</li>
+<li><b>Pass the exam.</b> PSI gives the Residential Builder and M&amp;A Contractor exams at five testing centers in the state, and the exam fee is paid to PSI when you book.</li>
+</ol>
+<h3>The 60 hours</h3>
+{T(["Subject", "Hours"], [
+    ["Business management, estimating and job costing", "6"],
+    ["Design and building science", "6"],
+    ["Contracts, liability and risk management", "6"],
+    ["Marketing and sales", "6"],
+    ["Project management and scheduling", "6"],
+    ["The Michigan Residential Code", "6"],
+    ["MIOSHA construction safety standards", "6"],
+    ["Other approved topics", "18"],
+])}
+<h2>Fees</h2>
+{T(["Fee", "Amount"], [
+    ["Application, Residential Builder or M&amp;A Contractor", "$195"],
+    ["Application, salesperson or branch office", "$195"],
+    ["Renewal", "$150"],
+    ["Late renewal", "$170"],
+    ["Relicensure", "$185"],
+    ["Qualifying officer change; name or address change", "$10 each"],
+])}
+<p class="note">LARA’s application form waives the initial fee for armed forces veterans who send the documents it lists.</p>
+<p>A company holds its own Residential Builder Company or M&amp;A Company license and needs a licensed individual as its qualifying officer. LARA denies a company application filed without one, and the fee is not refunded.</p>
+""",
+        "links": [("LARA: Bureau of Construction Codes, Licensing Section", "https://www.michigan.gov/lara/bureau-list/bcc/Sections/Licensing-Section"),
+                  ("LARA: prelicensure education requirements", "https://www.michigan.gov/lara/bureau-list/bcc/Sections/Licensing-Section/residential-builders/forms/prelicensure-education-requirements-for-residential-builder-and-maintenance-alteration-contractor-a"),
+                  ("LARA: residential builder license fees", "https://www.michigan.gov/en/lara/bureau-list/bcc/forms/licensing/builders/license-fees"),
+                  ("MCL 339.2403 (exemptions, including the $600 rule)", "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-339-2403")],
+    },
+    {
+        "state": "south-carolina", "slug": "mechanical-contractor-license", "h1": "South Carolina mechanical contractor license",
+        "title": "South Carolina mechanical contractor license: groups and exams",
+        "answer": "South Carolina requires a Mechanical Contractor license for commercial HVAC, electrical, plumbing and similar work over $10,000. The license costs $350, and its group, 1 to 5, sets the largest job you may take.",
+        "facts": [("License needed over", "$10,000"), ("License fee", "$350"), ("Experience", "2 years"), ("Expires", "Oct 31, odd years")],
+        "body": f"""
+<h2>What counts as mechanical contracting</h2>
+<p>The Contractor’s Licensing Board issues the Mechanical Contractor license in eight subclassifications: air conditioning, electrical, heating, lightning protection systems, packaged equipment, plumbing, pressure and process piping, and refrigeration. You need the license when the total cost of the regulated work is more than $10,000.</p>
+<p>This is the commercial license. Residential HVAC, electrical and plumbing work is handled separately by the Residential Builders Commission; see the <a href="/state/south-carolina/license/">South Carolina license guide</a>.</p>
+<h2>License groups</h2>
+<p>Every license is issued in a group that limits the size of each bid and job. You qualify for a group with a financial statement that meets either the working capital or the net worth figure (not both), or with a surety bond.</p>
+{T(["Group", "Limit per bid and job", "Working capital", "Net worth", "Surety bond"], [
+    ["1", "$35,000", "$3,500", "$7,000", "$7,000"],
+    ["2", "$100,000", "$10,000", "$15,000", "$15,000"],
+    ["3", "$200,000", "$20,000", "$30,000", "$30,000"],
+    ["4", "$400,000", "$40,000", "$60,000", "$60,000"],
+    ["5", "Unlimited", "$200,000", "$300,000", "$300,000"],
+])}
+<p class="note">Figures from the Board’s application instructions (Doc 165, version of December 22, 2025). The financial statement must be compiled by a licensed CPA in line with GAAP.</p>
+<h2>Exams and experience</h2>
+<p>The license is held by the business, which names a Primary Qualifying Party (PQP) for each subclassification: the person responsible for directing or reviewing the work. The PQP must:</p>
+<ul>
+<li>Pass the <b>South Carolina Business Management and Law for Commercial Contractors</b> exam.</li>
+<li>Pass the <b>technical exam</b> for the subclassification. Both exams are given by PSI, and no approval from the Board is needed to book them.</li>
+<li>Show <b>at least 2 years of work experience within the past 5 years</b>, on the Board’s work experience affidavit.</li>
+</ul>
+<p>The Board accepts a current master certification from the Municipal Association of South Carolina (MASC) or CAGC in place of the electrical, plumbing or heating and air technical exam.</p>
+<h2>How to apply</h2>
+<ol>
+<li>Pass the exams first. They must be passed before the application is filed.</li>
+<li>File the initial application (Doc 165) with the $350 fee, which is not refundable.</li>
+<li>Add the Secretary of State verification, unless you are a sole proprietor.</li>
+<li>Add the financial statement or surety bond for the group you want.</li>
+<li>Add the qualifying party application (Doc 168) and the PSI pass sheets or an approved exam waiver.</li>
+</ol>
+<h2>Licensed in another state?</h2>
+<p>South Carolina waives the technical exam for trades on its Technical Exam Waiver Agreement List when you hold a license in good standing in a state that gave you its exam. A license you got by waiver or grandfathering does not count, and you still take the South Carolina business and law exam. More in <a href="/guides/contractor-license-reciprocity-by-state/">contractor license reciprocity by state</a>.</p>
+<h2>Renewal</h2>
+<p>Mechanical Contractor licenses expire on October 31 of odd-numbered years.</p>
+""",
+        "links": [("SC Contractor’s Licensing Board: licensure", "https://www.llr.sc.gov/clb/clb_licensure.aspx"),
+                  ("General and Mechanical Contractor application requirements (Doc 165)", "https://www.llr.sc.gov/clb/Forms/DOC165.pdf"),
+                  ("SC Contractor’s Licensing Board: general information", "https://llr.sc.gov/clb/clb_general.aspx"),
+                  ("SC Contractor’s Licensing Board: frequently asked questions", "https://llr.sc.gov/clb/faq.aspx")],
+    },
+    {
+        "state": "wisconsin", "slug": "dwelling-contractor-qualifier", "h1": "Wisconsin Dwelling Contractor Qualifier certification",
+        "title": "Wisconsin Dwelling Contractor Qualifier: course and renewal",
+        "answer": "A Wisconsin Dwelling Contractor Qualifier is the person whose training lets a contractor pull permits for one- and two-family homes. It takes a 12-hour approved course, with no state exam, and 12 hours of continuing education every two years.",
+        "facts": [("Initial course", "12 hours"), ("State exam", "None"), ("Continuing education", "12 hours / 2 years"), ("Agency", "DSPS")],
+        "body": """
+<h2>What the Qualifier is for</h2>
+<p>Wisconsin will not issue a building permit for a one- or two-family dwelling to a contractor unless the business holds a Dwelling Contractor certification (or the restricted version) and the business holds, or employs, a person certified as a Dwelling Contractor Qualifier. The Qualifier certification is what shows the permit office that the education requirement has been met.</p>
+<p>So there are two credentials, and most small contractors need both:</p>
+<ul>
+<li><b>Dwelling Contractor</b>: held by the business, and tied to proof of liability insurance or a bond. It is valid for no more than one year at a time.</li>
+<li><b>Dwelling Contractor Qualifier</b>: held by an individual, the owner or an employee.</li>
+</ul>
+<p>An owner working on a home they live in does not need either.</p>
+<h2>The initial 12-hour course</h2>
+<p>To apply you must have completed at least 12 hours in an approved initial qualifier course in dwelling construction, within one year before the date of the application. An older certificate does not count.</p>
+<p>Courses are run by private providers, trade associations and technical colleges that the Department of Safety and Professional Services (DSPS) has approved; DSPS publishes the provider list. There is no separate state exam, but the course itself includes tests, and DSPS requires a score of 70 percent to pass them.</p>
+<h2>How to apply</h2>
+<ol>
+<li>Finish an approved initial qualifier course.</li>
+<li>Apply online through the DSPS LicensE portal and upload the proof of completion.</li>
+<li>Pay the application and certification fees. DSPS lists the current amounts in its trades fee schedule.</li>
+</ol>
+<h2>Renewal and continuing education</h2>
+<p>Renewal depends on completing at least 12 hours of approved continuing education before the certification expires, every two years. At least 4 of those hours must be on construction laws and codes, contracts, liability and risk management. Only courses approved by DSPS count.</p>
+<p>DSPS publishes the renewal dates and fees for the trades credentials on its renewal dates page.</p>
+<p>Commercial building work and the licensed trades (electrical, plumbing, HVAC) have their own requirements; see the <a href="/state/wisconsin/license/">Wisconsin license guide</a>.</p>
+""",
+        "links": [("DSPS: Dwelling Contractor Qualifier", "https://dsps.wi.gov/Pages/Professions/DwellingContractorQualifier/Default.aspx"),
+                  ("DSPS: Dwelling Contractor", "https://dsps.wi.gov/Pages/Professions/DwellingContractor/Default.aspx"),
+                  ("Wis. Admin. Code SPS 305.31 and 305.315", "https://docs.legis.wisconsin.gov/code/admin_code/sps/safety_and_buildings_and_environment/301_319/305/III/315"),
+                  ("DSPS: subject matter for Dwelling Contractor Qualifier courses", "https://dsps.wi.gov/Documents/DSPSDwellingContractorQualifierSubjectMatter.pdf"),
+                  ("Wis. Stat. § 101.654", "https://docs.legis.wisconsin.gov/statutes/statutes/101/II/654")],
+    },
+]

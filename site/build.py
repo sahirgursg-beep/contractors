@@ -350,8 +350,14 @@ else{{o.className='result no';o.textContent='Over the limit: not small under NAI
 <p class="note">More states are being added. Each guide shows the date its figures were last checked against the official source.</p></div></section>'''
     pages["/state/"] = page("/state/", "Contractor license requirements by state | ContractorRules",
         "State-by-state contractor license requirements: who licenses, when a license is required, exams, bonds and fees, from official sources.", body, "lic")
+    import trades
+    by_state = {}
+    for t in trades.PAGES:
+        by_state.setdefault(t["state"], []).append(t)
     for g in GUIDES:
         sb = [n for n in bids if n.get("state") == g["code"]]
+        more = "".join(f'<li><a href="/state/{g["slug"]}/{t["slug"]}/">{e(t["h1"])}</a></li>' for t in by_state.get(g["slug"], []))
+        more = f'<h2>More on {g["name"]}</h2><ul>{more}</ul>' if more else ""
         others = " · ".join(f'<a href="/state/{x["slug"]}/license/">{x["name"]}</a>' for x in GUIDES if x is not g)
         facts = "".join(f'<div class="card"><div class="k">{e(k)}</div><div class="v" style="font-size:clamp(22px,3.4vw,28px)">{e(v)}</div></div>' for k, v in g["facts"])
         bidline = (f'<p><a class="btn" href="/federal-bids/?state={g["code"]}">See {len(sb)} open federal construction bids in {g["name"]}</a></p>' if sb else "")
@@ -360,6 +366,7 @@ else{{o.className='result no';o.textContent='Over the limit: not small under NAI
                      [("/", "ContractorRules"), ("/state/", "State licenses"), (f"/state/{g['slug']}/license/", g["name"])])
         body += f'''<section><div class="wrap grid facts">{facts}</div></section>
 <section style="padding-top:0"><div class="wrap"><div class="prose">{g["body"]}
+{more}
 <h2>Official sources</h2><ul>{links}</ul>
 <p class="note">Last checked against these sources on {human(g.get("checked", CHECKED))}. This page is general information, not legal advice. Rules and fees change; confirm with the agency before you bid or sign a contract.</p>
 {bidline}
@@ -370,6 +377,27 @@ else{{o.className='result no';o.textContent='Over the limit: not small under NAI
                                                       "reviewed": g.get("checked", CHECKED), "sources": g["links"]}
         pages[f"/state/{g['slug']}/license/"] = page(f"/state/{g['slug']}/license/",
             f"{g['name']} contractor license requirements ({CHECKED[:4]}) | ContractorRules", g["answer"][:155], body, "lic")
+
+    # ---- state + trade pages (one licence in depth)
+    for t in trades.PAGES:
+        g = next(x for x in GUIDES if x["slug"] == t["state"])
+        u = f"/state/{g['slug']}/{t['slug']}/"
+        chk_t = t.get("checked", trades.CHECKED)
+        facts = "".join(f'<div class="card"><div class="k">{e(k)}</div><div class="v" style="font-size:clamp(22px,3.4vw,28px)">{e(v)}</div></div>' for k, v in t["facts"])
+        links = "".join(f'<li><a href="{h}" rel="noopener">{e(n)}</a></li>' for n, h in t["links"])
+        sib = " · ".join(f'<a href="/state/{x["state"]}/{x["slug"]}/">{e(x["h1"])}</a>' for x in trades.PAGES if x is not t)
+        body = intro(t["h1"], e(t["answer"]),
+                     [("/", "ContractorRules"), ("/state/", "State licenses"), (f"/state/{g['slug']}/license/", g["name"]), (u, t["h1"])])
+        body += f'''<section><div class="wrap grid facts">{facts}</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="prose">{t["body"]}
+<h2>Official sources</h2><ul>{links}</ul>
+<p class="note">Last checked against these sources on {human(chk_t)}. This page is general information, not legal advice. Rules and fees change; confirm with the agency before you bid or sign a contract.</p>
+<p><a class="btn" href="/state/{g["slug"]}/license/">All {g["name"]} contractor license requirements</a></p>
+<h2>Other license guides</h2><p>{sib}</p>
+<p><a href="/state/">Contractor licenses by state</a> · <a href="/guides/contractor-license-vs-registration-vs-permit/">License vs registration vs permit</a> · <a href="/guides/contractor-license-reciprocity-by-state/">Reciprocity and exam waivers</a></p>
+</div></div></section>'''
+        ARTICLES[u] = {"title": t["h1"], "desc": t["answer"], "reviewed": chk_t, "sources": t["links"]}
+        pages[u] = page(u, f"{t['title']} | ContractorRules", t["answer"], body, "lic")
 
     # ---- home
     n45 = sum(1 for r in main if r["receipts_musd"] == 45)
