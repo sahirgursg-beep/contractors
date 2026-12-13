@@ -1,5 +1,24 @@
 [
 {
+"noticeId": "26043c17dcf24b7cb8cc682c880ae508",
+"title": "Z1DA--Project No. 583-22-106- Replace Electrical Panels & Expand  Distribution.",
+"solicitationNumber": "36C25027B0002_1",
+"fullParentPathName": "VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.250-NETWORK CONTRACT OFFICE 10 (36C250)",
+"postedDate": "2026-12-12",
+"type": "Solicitation",
+"baseType": "Solicitation",
+"typeOfSetAside": "SDVOSBC",
+"typeOfSetAsideDescription": "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+"responseDeadLine": "2026-12-16T10:00:00-05:00",
+"naicsCode": "238210",
+"classificationCode": "Z1DA",
+"active": "Yes",
+"archiveDate": "2027-02-10",
+"uiLink": "https://sam.gov/workspace/contract/opp/26043c17dcf24b7cb8cc682c880ae508/view",
+"state": "IN",
+"city": null
+},
+{
 "noticeId": "fbbae52ad6dd43fdacb73a1eaf893666",
 "title": "FCI Englewood - Replace Powerhouse Roof Temp Repairs",
 "solicitationNumber": "15B40327PR000117",
@@ -22588,25 +22607,6 @@
 "office_state": "NC"
 },
 {
-"noticeId": "12ed2565c7c64d6fa2954b94cb9bf20d",
-"title": "New Meadows Range Barn",
-"solicitationNumber": "1240LT27Q0027",
-"fullParentPathName": "AGRICULTURE, DEPARTMENT OF.FOREST SERVICE.PAYETTE NATIONAL FOREST",
-"postedDate": "2026-11-24",
-"type": "Combined Synopsis/Solicitation",
-"baseType": "Combined Synopsis/Solicitation",
-"typeOfSetAside": "SBA",
-"typeOfSetAsideDescription": "Small Business Set Aside - Total",
-"responseDeadLine": "2026-11-28T17:00:00-07:00",
-"naicsCode": "237110",
-"classificationCode": "Z2JZ",
-"active": "Yes",
-"archiveDate": "2026-12-13",
-"uiLink": "https://sam.gov/workspace/contract/opp/12ed2565c7c64d6fa2954b94cb9bf20d/view",
-"state": "ID",
-"city": null
-},
-{
 "noticeId": "091c3435268a42bd9638a73b168eaef3",
 "title": "Mike Monroney Aeronautical Center (MMAC) Industrial Waste Water Treatment Plant Upgrades",
 "solicitationNumber": "6973GH-27-R-00005",
@@ -25088,25 +25088,6 @@
 "state": null,
 "city": null,
 "office_state": "KY"
-},
-{
-"noticeId": "4eb94e72320a40c883f3a7dac4b0118f",
-"title": "Remediation of storm damage to station multi-Purpose Bldg",
-"solicitationNumber": "30332Q270000002",
-"fullParentPathName": "HOMELAND SECURITY, DEPARTMENT OF.US COAST GUARD.BASE NEW ORLEANS",
-"postedDate": "2026-11-20",
-"type": "Combined Synopsis/Solicitation",
-"baseType": "Combined Synopsis/Solicitation",
-"typeOfSetAside": "SBA",
-"typeOfSetAsideDescription": "Small Business Set Aside - Total",
-"responseDeadLine": "2026-11-28T12:00:00-06:00",
-"naicsCode": "238220",
-"classificationCode": "Z2AZ",
-"active": "Yes",
-"archiveDate": "2026-11-30",
-"uiLink": "https://sam.gov/workspace/contract/opp/4eb94e72320a40c883f3a7dac4b0118f/view",
-"state": "AL",
-"city": "Dauphin Island"
 },
 {
 "noticeId": "4caed67e322148e587abd04c0d23c664",
