@@ -117,6 +117,25 @@
 "city": "Augusta"
 },
 {
+"noticeId": "e78f45d3679848ee855547bb8b749edf",
+"title": "RENOVATION OF BUILDING 704 FOR CNRK OFFICE USE AT CFAC",
+"solicitationNumber": "N40084-27-Q-4001",
+"fullParentPathName": "DEPT OF DEFENSE.DEPT OF THE NAVY.NAVFAC.NAVFAC PACIFIC CMD.NAVFAC FAR EAST.NAVFACSYSCOM FAR EAST",
+"postedDate": "2026-12-14",
+"type": "Solicitation",
+"baseType": "Solicitation",
+"typeOfSetAside": "NONE",
+"typeOfSetAsideDescription": "No Set aside used",
+"responseDeadLine": "2026-12-18T14:00:00+09:00",
+"naicsCode": "236220",
+"classificationCode": "Z2AZ",
+"active": "Yes",
+"archiveDate": "2027-01-02",
+"uiLink": "https://sam.gov/workspace/contract/opp/e78f45d3679848ee855547bb8b749edf/view",
+"state": "KR-48",
+"city": "CHANGWON"
+},
+{
 "noticeId": "e6b840aa56544adc8565c1d27168ef7f",
 "title": "NMUSA - Chiller Yard Enclosure",
 "solicitationNumber": "PANDTA-27-P-0000-042922",
@@ -1160,6 +1179,25 @@
 "uiLink": "https://sam.gov/workspace/contract/opp/0fc4bade7b6347f99a15ac74d2738e7b/view",
 "state": "AL",
 "city": "Montgomery"
+},
+{
+"noticeId": "0b32ef4f65454165ae5d6b0a40e8eb45",
+"title": "PM & CERT BACKFLOW PREVENTION DEVICES",
+"solicitationNumber": "36C26227Q0156 ",
+"fullParentPathName": "VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.262-NETWORK CONTRACT OFFICE 22 (36C262)",
+"postedDate": "2026-12-14",
+"type": "Presolicitation",
+"baseType": "Presolicitation",
+"typeOfSetAside": "SDVOSBC",
+"typeOfSetAsideDescription": "Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+"responseDeadLine": "2026-12-21T13:00:00-08:00",
+"naicsCode": "238220",
+"classificationCode": "J045",
+"active": "Yes",
+"archiveDate": "2027-01-05",
+"uiLink": "https://sam.gov/workspace/contract/opp/0b32ef4f65454165ae5d6b0a40e8eb45/view",
+"state": "CA",
+"city": null
 },
 {
 "noticeId": "04a96c700f4f4ee3b8a7333295f5e672",
