@@ -2132,6 +2132,25 @@
 "city": null
 },
 {
+"noticeId": "0c7bd8211a5c42f2a4bdeabb4ba7f956",
+"title": "Industry Day - Fort Sheridan Area Maintenance Support Activity (AMSA) – Construction Management at Risk using Other Transaction Authority (CM@Risk w/OTA)",
+"solicitationNumber": "W912QR-27-SHERIDAN-AMSA",
+"fullParentPathName": "DEPT OF DEFENSE.DEPT OF THE ARMY.US ARMY CORPS OF ENGINEERS.ENGINEER DIVISION GREAT LAKES AND OHIO.ENDIST LOUISVILLE.W072 ENDIST LOUISVILLE",
+"postedDate": "2026-12-15",
+"type": "Special Notice",
+"baseType": "Special Notice",
+"typeOfSetAside": null,
+"typeOfSetAsideDescription": null,
+"responseDeadLine": "2027-01-07T09:00:00-06:00",
+"naicsCode": "236220",
+"classificationCode": "Y1EB",
+"active": "Yes",
+"archiveDate": "2027-02-05",
+"uiLink": "https://sam.gov/workspace/contract/opp/0c7bd8211a5c42f2a4bdeabb4ba7f956/view",
+"state": "IL",
+"city": "Fort Sheridan"
+},
+{
 "noticeId": "0c142afc6a7f4636876138fc5e7a3049",
 "title": "Small Arms Range Construction Pease ANGB",
 "solicitationNumber": "W50S8A27BA002",
