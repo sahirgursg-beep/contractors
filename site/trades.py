@@ -304,4 +304,42 @@ PAGES = [
                   ("Texas State Board of Plumbing Examiners", "https://tsbpe.texas.gov/"),
                   ("TDLR: license search", "https://www.tdlr.texas.gov/LicenseSearch/")],
     },
+    {
+        "state": "indiana", "slug": "hvac-license", "h1": "Indiana HVAC license",
+        "title": "Indiana HVAC license: no state license, city rules apply",
+        "answer": "Indiana has no state HVAC license. Cities and counties decide: Indianapolis, for example, requires an HVAC contractor license, with an exam and approval by its Board of Heating and Cooling Examiners before you apply.",
+        "facts": [("State HVAC license", "None"), ("Licensed by", "City or county"), ("Indianapolis exam", "Required"), ("Indianapolis agency", "BNS")],
+        "checked": "2026-12-17",
+        "body": """
+<h2>Who licenses HVAC contractors in Indiana</h2>
+<p>The state licenses only plumbers and plumbing contractors. For heating and cooling work there is no state license, and each city or county decides whether to license the trade and how. That means the answer depends on where the job is, and a license from one city does not cover the next one unless that city says so.</p>
+<p>Before you bid in a new place, ask its building department three things: whether HVAC contractors are licensed there, whether it accepts a license from another Indiana jurisdiction, and what bond and insurance it wants on file.</p>
+<h2>Indianapolis</h2>
+<p>The Department of Business and Neighborhood Services (BNS) licenses HVAC contractors working in the Consolidated City of Indianapolis. The excluded cities of Lawrence, Beech Grove, Speedway and Southport are not covered by it.</p>
+<h3>Work that needs the license</h3>
+<p>Section 875-301 of the city code requires an HVAC contractor license to install, modernize, replace, service or repair all or any part of:</p>
+<ul>
+<li>a heating system or space heating equipment</li>
+<li>a cooling system or space cooling equipment</li>
+<li>refrigeration equipment</li>
+<li>ductwork for an exhaust hood larger than four square feet in a Class 2 structure</li>
+<li>ductwork for any exhaust hood in a Class 1 structure</li>
+</ul>
+<h3>How to get it</h3>
+<ol>
+<li><b>Apply to the Board of Heating and Cooling Examiners and pass the exam.</b> You need the board’s approval before you can file a license application. The board publishes a new exam application each year.</li>
+<li><b>Complete the HVAC license application packet.</b> The same packet is used for new licenses and renewals, and it lists the current requirements.</li>
+<li><b>Email the application, your insurance certificate and your bond</b> to contractors@indy.gov. Applications cannot be completed online; they can also be mailed to BNS.</li>
+<li><b>Pay the fees.</b> BNS reviews the submittal, adds the fees to the license and emails a payment link. The license cards arrive by email after payment.</li>
+</ol>
+<p>The board also has a reciprocal application, for contractors who qualify on the strength of a license held elsewhere.</p>
+<h3>Authorized agents</h3>
+<p>Authorized agents are the people allowed to apply for permits on the company’s behalf. Each licensed company gets five at no charge; adding more puts a $63 fee on the license.</p>
+<h2>Other trades in Indianapolis</h2>
+<p>BNS also licenses general, electrical and wrecking contractors. Electrical and wrecking work follow the same pattern as HVAC: exam and board approval first, then the license application. Plumbing contractors hold a state license from the Indiana Plumbing Commission and register it with the city.</p>
+<p>For the rest of the state, see the <a href="/state/indiana/license/">Indiana license guide</a>.</p>
+""",
+        "links": [("Indianapolis BNS: contractor licenses", "https://www.indy.gov/activity/contractor-licenses"),
+                  ("Indiana PLA: plumbing licensing", "https://www.in.gov/pla/professions/plumbing-home/plumbing-licensing-information/")],
+    },
 ]
