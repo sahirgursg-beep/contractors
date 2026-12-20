@@ -63,8 +63,14 @@ GUIDES = [
 <li><b>Plumbers:</b> use the Texas State Board of Plumbing Examiners license lookup.</li>
 <li><b>General contractors and remodelers:</b> there is no state license to check, so ask for the city registration where it applies, proof of general liability insurance, references, and which licensed electrical, plumbing and HVAC companies they will use.</li>
 </ul>
-<h2>What a general contractor still needs</h2>
-<p>Many cities require contractors to register with the building department before pulling permits, and each city runs its own process. Check with the permit office where the job is. You also need a sales and use tax permit from the Texas Comptroller, and the insurance your clients and the city require.</p>
+<h2>How to become a general contractor in Texas</h2>
+<p>Because the state issues no general contractor license, there is no state application, exam or bond to complete. What a general contractor does need is local and practical:</p>
+<ol>
+<li><b>Register with the city where you will work, if it asks.</b> Many cities require contractors to register with the building department before pulling permits, and each city runs its own process. Check with the permit office where the job is.</li>
+<li><b>Get a sales and use tax permit</b> from the Texas Comptroller.</li>
+<li><b>Carry the insurance</b> your clients and the city require.</li>
+<li><b>Use state-licensed trades</b> for any electrical, plumbing or air conditioning work on the job. The general contractor does not need those licenses, but the people doing that work do.</li>
+</ol>
 <h2>HVAC contractor license</h2>
 <p>A Class A license covers equipment of any size. A Class B license is limited to systems of up to 25 tons of cooling or 1.5 million BTU per hour of heating. To qualify you need 48 months of practical experience under a licensed contractor within the last 72 months, then pass the exam. The license must be renewed every year, and you must carry commercial general liability insurance while it is active.</p>
 {costs}
