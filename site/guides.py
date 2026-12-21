@@ -125,7 +125,7 @@ GUIDES = [
         "slug": "contractor-license-reciprocity-by-state",
         "title": "Contractor license reciprocity: which states waive the trade exam",
         "short": "License reciprocity by state",
-        "reviewed": "2026-12-07",
+        "reviewed": "2026-12-21",
         "desc": "Which state contractor boards waive their trade exam for contractors licensed in another state, which accept the NASCLA commercial exam, and what you still have to do in the new state.",
         "tool": ("/state/", "Check the rules in the state you are moving into"),
         "body": """
@@ -149,6 +149,8 @@ GUIDES = [
 <p>The National Association of State Contractors Licensing Agencies (NASCLA) runs an accredited Commercial Building exam that 20 agencies accept in place of their own trade exam, including Alabama, Arizona (B-1 and B-2, exam taken within the past 2 years), Arkansas, California (see above), Florida (state business, finance and building code portions still required), Georgia, Louisiana, Mississippi, Nevada, New Mexico, North Carolina, Oregon, South Carolina, Tennessee, Utah, Virginia and West Virginia. If you expect to work in several of these states, taking the NASCLA exam once can be simpler than chasing bilateral agreements.</p>
 <h2>States with no state general contractor license</h2>
 <p>Texas, Illinois, Ohio, Colorado and several other states do not license general contractors statewide, so there is nothing to reciprocate: you check city or county rules and any state trade licenses instead. Our <a href="/state/">state guides</a> list who licenses what in each state.</p>
+<h2>Washington: registration instead of a license</h2>
+<p>Washington does not license general contractors by exam, so there is no exam to waive. Every construction contractor registers with the Department of Labor and Industries (L&amp;I) instead, whatever state they come from. A registration needs a Washington business license, general liability insurance and a continuous contractor surety bond: $30,000 for a general contractor and $15,000 for a specialty contractor, the amounts in force for registrations and renewals since July 1, 2024. A specialty contractor works in one of L&amp;I’s 63 specialties and cannot hire subcontractors; a contractor who subcontracts needs the general registration. Electrical and plumbing work have their own L&amp;I licensing and certification rules.</p>
 <h2>How to apply</h2>
 <ol><li>Find the target board’s reciprocity or exam waiver form and the classification that matches yours.</li>
 <li>Ask your home board to complete the verification part. Many charge a fee; Louisiana’s is $85 per request.</li>
@@ -166,7 +168,9 @@ GUIDES = [
                     ("N.C. Gen. Stat. 87-15.1: Reciprocity of licensing", "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_87/GS_87-15.1.pdf"),
                     ("Ariz. Admin. Code R4-9-106: Examinations", "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R4-9-106"),
                     ("Nevada NAC 624.615: Licensure in another state", "https://www.law.cornell.edu/regulations/nevada/NAC-624-615"),
-                    ("NASCLA: Participating agencies", "https://www.nascla.org/page/ParticipatingAgencies")],
+                    ("NASCLA: Participating agencies", "https://www.nascla.org/page/ParticipatingAgencies"),
+                    ("Washington L&I: Register as a contractor", "https://www.lni.wa.gov/RegisterAsAContractor"),
+                    ("Washington L&I: higher contractor bonds from July 1, 2024", "https://www.lni.wa.gov/news-events/article/24-13/")],
     },
     {
         "slug": "roofing-license-by-state",

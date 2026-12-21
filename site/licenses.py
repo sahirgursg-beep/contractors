@@ -71,6 +71,24 @@ GUIDES = [
 <li><b>Carry the insurance</b> your clients and the city require.</li>
 <li><b>Use state-licensed trades</b> for any electrical, plumbing or air conditioning work on the job. The general contractor does not need those licenses, but the people doing that work do.</li>
 </ol>
+<h2>City rules in Houston, Dallas, Austin and San Antonio</h2>
+<p>The four largest cities handle general contractors in four different ways:</p>
+<div class="tablewrap"><table><thead><tr><th>City</th><th>General contractor</th><th>Licensed trades</th></tr></thead><tbody>
+<tr><td>Houston</td><td>No city license or registration. A building permit can be bought by the owner, an agent or a contractor.</td><td>Master electricians, electrical contractors, master plumbers and air conditioning contractors register their state license with the city before buying trade permits.</td></tr>
+<tr><td>Dallas</td><td>City contractor registration before a permit is issued. The city’s form treats residential and commercial general contractors, roofing, fence, foundation, demolition and pool contractors as general contractors. A homeowner working on their own home can file a homeowner’s exemption instead.</td><td>Trade contractors register too; the city’s permitting system will not issue a permit to a contractor whose registration or insurance has lapsed.</td></tr>
+<tr><td>Austin</td><td>Register once with Building and Trade Contractor Services through an Austin Build + Connect account and a letter of authorization; you get a contractor PIN. No annual renewal unless your name, address or agents change.</td><td>Trade contractors register with their state license and update the registration every year.</td></tr>
+<tr><td>San Antonio</td><td>Commercial general contractors: no license or registration. Residential work needs one of the two registrations below.</td><td>All state-licensed contractors register with Development Services before any permit is issued; first registrations are made in person.</td></tr>
+</tbody></table></div>
+<h3>San Antonio’s two residential registrations</h3>
+<div class="tablewrap"><table><thead><tr><th></th><th>Home Improvement Contractor</th><th>Residential Building Contractor</th></tr></thead><tbody>
+<tr><td>Covers</td><td>Non-structural remodeling, repair, replacement, conversions</td><td>New homes, structural alterations, additions, foundation repairs, detached accessory buildings over 300 sq ft</td></tr>
+<tr><td>Fee</td><td>$150 for two years</td><td>$170 for two years</td></tr>
+<tr><td>Liability insurance per occurrence</td><td>$300,000</td><td>$500,000</td></tr>
+<tr><td>Liability insurance, total</td><td>$600,000</td><td>$1,000,000</td></tr>
+<tr><td>Products and completed operations</td><td>$300,000</td><td>$500,000</td></tr>
+<tr><td>Also required</td><td>FBI background check, photo ID</td><td>FBI background check, photo ID, and a residential ICC certification (or one the building official approves) held by the registrant or an agent</td></tr>
+</tbody></table></div>
+<p>Every other city sets its own rules, so check with the permit office where the job is.</p>
 <h2>HVAC contractor license</h2>
 <p>A Class A license covers equipment of any size. A Class B license is limited to systems of up to 25 tons of cooling or 1.5 million BTU per hour of heating. To qualify you need 48 months of practical experience under a licensed contractor within the last 72 months, then pass the exam. The license must be renewed every year, and you must carry commercial general liability insurance while it is active.</p>
 {costs}
@@ -81,7 +99,14 @@ GUIDES = [
         "links": [("TDLR: apply for an air conditioning and refrigeration contractor license", "https://www.tdlr.texas.gov/acr/contractor-apply.htm"),
                   ("Texas State Board of Plumbing Examiners", "https://tsbpe.texas.gov/"),
                   ("16 Tex. Admin. Code § 75.40: contractor insurance requirements", "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-75-40"),
-                  ("TDLR: license search", "https://www.tdlr.texas.gov/LicenseSearch/")],
+                  ("TDLR: license search", "https://www.tdlr.texas.gov/LicenseSearch/"),
+                  ("Houston Permitting Center: Commercial Permitting 101 (who can purchase a permit)", "https://www.houstonpermittingcenter.org/sites/g/files/nwywnm431/files/2025-09/Commercial%20Permitting%20101_BuildExpo%202025%20%281%29.pdf"),
+                  ("Houston Permitting Center: Master Plumber Registration", "https://www.houstonpermittingcenter.org/hpwcode1165"),
+                  ("City of Dallas: Application for Contractor Registration (general contractor)", "https://dallas.gov/departments/sustainabledevelopment/buildinginspection/DCH%20documents/pdf/BI_GeneralContractor_RegistrationForm_10-16-2017.pdf"),
+                  ("City of Dallas: Homeowner’s Exemption from Registration as a Contractor", "https://dallas.gov/departments/sustainabledevelopment/buildinginspection/DCH%20documents/HOMEOWNERS%20EXEMPTION%20FROM%20REG-Acc.pdf"),
+                  ("City of Austin: Contractor Registration", "https://www.austintexas.gov/development-services/contractor-registration"),
+                  ("City of San Antonio: Building and Home Improvement contractor registration", "https://www.sa.gov/Directory/Departments/DSD/Contractor/Building-Home-Improvement")],
+        "checked": "2026-12-21",
     },
     {
         "code": "FL", "slug": "florida", "name": "Florida", "agency": "Construction Industry Licensing Board (CILB)",
@@ -104,6 +129,24 @@ GUIDES = [
 </ol>
 <h2>Insurance</h2>
 {costs}
+<h2>Florida contractor license types</h2>
+<p>Section 489.105(3) of the Florida Statutes splits the state’s contractor categories into two divisions:</p>
+<div class="tablewrap"><table><thead><tr><th>Division</th><th>License</th><th>What it covers</th></tr></thead><tbody>
+<tr><td>I</td><td>General contractor</td><td>Any work that needs a license under the chapter, with no limit on building type or height</td></tr>
+<tr><td>I</td><td>Building contractor</td><td>Commercial and residential buildings up to three stories, and non-structural remodeling or repair of any building</td></tr>
+<tr><td>I</td><td>Residential contractor</td><td>One-, two- and three-family homes of up to two habitable stories</td></tr>
+<tr><td>II</td><td>Sheet metal</td><td>Sheet metal work, including air-handling systems and ductwork</td></tr>
+<tr><td>II</td><td>Roofing</td><td>Roofing, including waterproofing, roof coatings and skylights</td></tr>
+<tr><td>II</td><td>Class A, B and C air conditioning</td><td>A: any size system. B: up to 25 tons of cooling and 500,000 Btu of heating per system. C: servicing only, and no new Class C licenses since 1988</td></tr>
+<tr><td>II</td><td>Mechanical</td><td>Heating, cooling, boilers and piping, including gas and fuel lines</td></tr>
+<tr><td>II</td><td>Commercial pool/spa, residential pool/spa, pool/spa servicing</td><td>Building, repairing or servicing pools and spas, in the scope of each license</td></tr>
+<tr><td>II</td><td>Plumbing</td><td>Drainage, water supply, venting and gas piping inside buildings</td></tr>
+<tr><td>II</td><td>Underground utility and excavation</td><td>Main sewer, water and storm lines and utility lines up to the meter</td></tr>
+<tr><td>II</td><td>Solar</td><td>Solar water heating, pool heating and photovoltaic systems</td></tr>
+<tr><td>II</td><td>Pollutant storage systems</td><td>Installing and repairing pollutant storage tanks</td></tr>
+<tr><td>II</td><td>Specialty contractor</td><td>One phase of construction in a category the board sets by rule, such as gypsum drywall (below)</td></tr>
+</tbody></table></div>
+<p>Electrical and alarm system contractors are not in this list: they are licensed under a separate part of the same chapter (sections 489.501 to 489.538) by the Electrical Contractors’ Licensing Board.</p>
 <h2>Specialty licenses, such as gypsum drywall</h2>
 <p>Besides the main categories, the Construction Industry Licensing Board offers certified specialty licenses for narrower trades. The list includes specialty structure (such as aluminum enclosures and door and window installation), gypsum drywall, swimming pool specialties, marine, glass and glazing, tower, building demolition, irrigation and industrial facilities. A gypsum drywall specialty contractor installs drywall and the metal framing and accessories that go with it, including non-load-bearing metal studs. Specialty applicants follow the same application, exam and insurance process as other certified contractors.</p>
 <h2>Changes to local licensing since 2021</h2>
@@ -120,7 +163,9 @@ GUIDES = [
         "links": [("DBPR: construction industry FAQs", "https://www2.myfloridalicense.com/construction-industry/faqs/"),
                   ("Florida Statutes 489.103: exemptions", "https://www.flsenate.gov/Laws/Statutes/2025/489.103"),
                   ("DBPR: construction industry hot topics (local licensing changes)", "https://www2.myfloridalicense.com/construction-industry/hot-topics/"),
-                  ("Chapter 2023-271, Laws of Florida (HB 1383)", "https://laws.flrules.org/2023/271")],
+                  ("Chapter 2023-271, Laws of Florida (HB 1383)", "https://laws.flrules.org/2023/271"),
+                  ("Florida Statutes 489.105: definitions and contractor categories", "https://www.flsenate.gov/Laws/Statutes/2026/489.105")],
+        "checked": "2026-12-21",
     },
     {
         "code": "NY", "slug": "new-york", "name": "New York", "agency": "Local: NYC DCWP and DOB, counties",

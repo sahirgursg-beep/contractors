@@ -157,6 +157,31 @@ def setaside(n):
 CODE_PAGES = set()  # NAICS codes that have their own page (filled in build())
 
 
+def naics_structure(main):
+    """How the construction codes are numbered, built from the SBA table itself."""
+    def pick(prefix):
+        return [r for r in main if r["naics"].startswith(prefix)]
+    groups = {}
+    for r in main:
+        groups.setdefault(r["naics"][:4], []).append(r)
+    li = "".join(f'<li><b>{g}</b>: ' + ", ".join(f'<a href="/naics/{r["naics"]}/">{r["naics"]}</a> {e(r["title"])}' for r in rs) + "</li>"
+                 for g, rs in sorted(groups.items()))
+    n236, n237, n238 = len(pick("236")), len(pick("237")), len(pick("238"))
+    return f"""<h2>How construction NAICS codes are numbered</h2>
+<p>NAICS codes get more specific with each digit. Construction is <b>sector 23</b>, which has three subsectors: <b>236</b> construction of buildings ({n236} codes), <b>237</b> heavy and civil engineering construction ({n237} codes) and <b>238</b> specialty trade contractors ({n238} codes). The fourth digit is the industry group, and the full code has six digits.</p>
+<p>SBA sets size standards, and federal contracts are tagged, only at the six-digit level. So “NAICS code 23” or “NAICS code 238” names a group of industries, not a code you can put on a bid or a registration, and a number such as 236200 is not a real code: 2362 is a group, and its codes are the six-digit ones listed under it below.</p>
+<h3>Six-digit codes in each group</h3>
+<ul>{li}</ul>
+<h3>Which code fits a construction company</h3>
+<ul>
+<li><b>Home builders and remodelers</b> use the 2361 codes: 236115 for new single-family homes, 236116 for new multifamily housing, 236117 for builders who build homes for sale on their own land, and 236118 for residential remodelers.</li>
+<li><b>Commercial general contractors</b> usually use 236220, commercial and institutional building construction; factories and plants are 236210.</li>
+<li><b>Road, utility and other heavy construction</b> falls under 237, such as 237310 for highways, streets and bridges.</li>
+<li><b>Trade contractors</b> such as electricians, plumbers, roofers and drywall installers use their own 238 code.</li>
+</ul>
+<p>A business can hold several codes, but each federal contract has one, and the size standard of that code decides whether the business is small for that contract.</p>"""
+
+
 def naics_cell(code):
     """Notices sometimes carry a 2- to 5-digit code or a code outside construction: those have no page to link to."""
     return f'<a href="/naics/{e(code)}/">{e(code)}</a>' if code in CODE_PAGES else e(code)
@@ -248,7 +273,8 @@ def build():
 <p class="sub">All construction size standards are measured in average annual receipts. Select a code to check a business against it.</p>
 <div class="tablewrap"><table><thead><tr><th>NAICS</th><th>Industry</th><th class="num">Size standard</th></tr></thead><tbody>{"".join(trs)}</tbody></table></div>
 <p class="note">Source: U.S. Small Business Administration, Table of Small Business Size Standards (13 CFR 121.201), effective {eff}. Retrieved from data.sba.gov.</p>
-</div></section>"""
+</div></section>
+<section style="padding-top:0"><div class="wrap prose">{naics_structure(main)}</div></section>"""
     pages["/naics/construction/"] = page("/naics/construction/", "SBA size standards for construction NAICS codes (236, 237, 238) | ContractorRules",
         f"Current SBA small business size standards for all {len(main)} construction NAICS codes: $45 million for building and heavy construction, $19 million for most specialty trades.", body, "naics")
 

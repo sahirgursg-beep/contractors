@@ -85,7 +85,7 @@ PAGES = [
     },
     {
         "state": "michigan", "slug": "residential-builder-license", "h1": "Michigan Residential Builder license",
-        "title": "Michigan Residential Builder license: course, exam and fees",
+        "title": "Michigan Residential Builder and M&A license: exam and fees",
         "answer": "Michigan requires a Residential Builder or Maintenance & Alteration Contractor license for residential jobs of $600 or more. You need 60 hours of prelicensure education, a $195 application and a passing score on the PSI exam.",
         "facts": [("License needed from", "$600"), ("Prelicensure course", "60 hours"), ("Application fee", "$195"), ("Renewal fee", "$150")],
         "body": f"""
@@ -95,6 +95,10 @@ PAGES = [
 <li><b>Maintenance &amp; Alteration (M&amp;A) Contractor.</b> Limited to the trades listed on the license, such as roofing, siding, carpentry or basement waterproofing.</li>
 </ul>
 <p>Both are issued by the Department of Licensing and Regulatory Affairs (LARA). Commercial general contracting has no state license in Michigan.</p>
+<h2>Maintenance and alteration contractor license</h2>
+<p>An M&amp;A license is for contractors who work in particular trades rather than building or remodeling whole homes. LARA lists 13 trades:</p>
+<ul><li>Carpentry</li><li>Concrete</li><li>Excavation</li><li>Insulation work</li><li>Masonry</li><li>Siding</li><li>Roofing</li><li>Screens and storm sash</li><li>Gutters</li><li>Tile and marble</li><li>House wrecking</li><li>Swimming pools</li><li>Basement waterproofing</li></ul>
+<p>The trades you qualify for are printed on the license, and you may take contracts only in those trades. A roofer or siding installer usually needs an M&amp;A license; a contractor who takes on whole remodels or new homes needs the Residential Builder license. Electrical, plumbing and mechanical work are not M&amp;A trades: they need their own state licenses. The M&amp;A license uses the same 60 hours of prelicensure education, the same application and fees and the same exam provider as the Residential Builder license, set out below.</p>
 <h2>The $600 rule</h2>
 <p>The law exempts a single undertaking where the total contract price for labor, material and everything else is less than $600. The exemption does not apply when the work is only part of a larger job, or when a job is split into contracts under $600 to get around the law.</p>
 <h2>Is there a handyman license in Michigan?</h2>
@@ -138,7 +142,9 @@ PAGES = [
         "links": [("LARA: Bureau of Construction Codes, Licensing Section", "https://www.michigan.gov/lara/bureau-list/bcc/Sections/Licensing-Section"),
                   ("LARA: prelicensure education requirements", "https://www.michigan.gov/lara/bureau-list/bcc/Sections/Licensing-Section/residential-builders/forms/prelicensure-education-requirements-for-residential-builder-and-maintenance-alteration-contractor-a"),
                   ("LARA: residential builder license fees", "https://www.michigan.gov/en/lara/bureau-list/bcc/forms/licensing/builders/license-fees"),
-                  ("MCL 339.2403 (exemptions, including the $600 rule)", "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-339-2403")],
+                  ("MCL 339.2403 (exemptions, including the $600 rule)", "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-339-2403"),
+                  ("LARA: maintenance and alteration contractor license information", "https://www.michigan.gov/lara/bureau-list/bcc/Sections/Licensing-Section/residential-builders/lic-info/maintenance-alteration-contractor-license-information")],
+        "checked": "2026-12-21",
     },
     {
         "state": "south-carolina", "slug": "mechanical-contractor-license", "h1": "South Carolina mechanical contractor license",
