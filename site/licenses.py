@@ -391,7 +391,7 @@ GUIDES += [
         "costs": [["Personal injury liability insurance", "at least $50,000"], ["Property damage insurance", "at least $50,000"]],
         "costs_head": ["Requirement", "Minimum"],
         "links": [("PA Attorney General: home improvement contractor registration", "https://hic.attorneygeneral.gov/"),
-                  ("PA Attorney General: contractor FAQ", "https://www.attorneygeneral.gov/?p=6380")],
+                  ("PA Attorney General: registration information for contractors", "https://www.attorneygeneral.gov/businesses-and-organizations/home-improvement-contractor-registration/")],
     },
     {
         "code": "MI", "slug": "michigan", "name": "Michigan", "agency": "Department of Licensing and Regulatory Affairs (LARA)",
@@ -584,7 +584,7 @@ GUIDES += [
         "costs": [["Commercial license", "Commercial projects of $50,000 or more"], ["Residential license", "Residential construction or home improvement over $75,000"],
                   ["Home improvement registration", "Work on existing homes over $7,500 up to $75,000"], ["Mold remediation license", "Remediation projects of $7,500 or more"]],
         "costs_head": ["Credential", "When it is required"],
-        "links": [("LSLBC: types of licenses", "https://lslbc.louisiana.gov/?p=6334")],
+        "links": [("LSLBC: types of licenses", "https://lslbc.gov/types-of-licenses/")],
     },
     {
         "code": "MN", "slug": "minnesota", "name": "Minnesota", "agency": "Department of Labor and Industry (DLI)",

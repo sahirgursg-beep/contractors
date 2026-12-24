@@ -64,6 +64,12 @@ def page(path, title, desc, body, current="", extra=""):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{SITE}{path}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ContractorRules">
+<meta property="og:image" content="{SITE}/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1F2A33">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 {TAGS}
@@ -465,7 +471,7 @@ h.innerHTML=m.length?m.slice(0,8).map(function(c){{return '<li><a href="/naics/'
 i.addEventListener('input',go);f.addEventListener('submit',function(ev){{ev.preventDefault();var m=go();if(m.length===1)location.href='/naics/'+m[0][0]+'/';}});}})();
 </script>"""
     pages["/"] = page("/", "ContractorRules: compliance data for US construction contractors",
-                      "SBA size standards for every construction NAICS code, with more contractor rules coming. Collected from official sources.", body)
+                      "State contractor license and trade license rules, SBA size standards for construction NAICS codes and open federal bids, from official sources.", body)
 
     about = intro("About the data", "Where every rule on ContractorRules comes from, how it is kept current and what it can’t tell you.")
     about += f"""<section><div class="wrap"><div class="prose">

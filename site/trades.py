@@ -222,7 +222,6 @@ PAGES = [
         "links": [("DSPS: Dwelling Contractor Qualifier", "https://dsps.wi.gov/Pages/Professions/DwellingContractorQualifier/Default.aspx"),
                   ("DSPS: Dwelling Contractor", "https://dsps.wi.gov/Pages/Professions/DwellingContractor/Default.aspx"),
                   ("Wis. Admin. Code SPS 305.31 and 305.315", "https://docs.legis.wisconsin.gov/code/admin_code/sps/safety_and_buildings_and_environment/301_319/305/III/315"),
-                  ("DSPS: subject matter for Dwelling Contractor Qualifier courses", "https://dsps.wi.gov/Documents/DSPSDwellingContractorQualifierSubjectMatter.pdf"),
                   ("Wis. Stat. § 101.654", "https://docs.legis.wisconsin.gov/statutes/statutes/101/II/654")],
     },
     {
