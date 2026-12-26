@@ -4,7 +4,7 @@
 Usage: python3 site/build.py   (from the repo root)
 """
 import html, json, shutil
-import guides, seo
+import guides, insight, seo
 from datetime import date, datetime
 from pathlib import Path
 import seo_len
@@ -360,6 +360,8 @@ else{{o.className='result no';o.textContent='Over the limit: not small under NAI
 <h2>What the size standard means</h2>
 <p>A business whose primary industry is NAICS {code} counts as small for federal contracting and most SBA programs if its {basis} are at or below {v}. Receipts are averaged over the business’s latest five completed fiscal years, and the receipts of affiliated companies are added in.</p>
 <p>Federal contracting officers assign one NAICS code to each solicitation. When you bid on a small business set-aside, you must be small under the code on that solicitation, which may differ from your primary code. You represent your size for each NAICS code in your SAM.gov registration.</p>
+{insight.size_text(r, main, GROUPS[g])}
+{insight.code_market(code, bids, STATES, setaside, upd)}
 </div></div></section>
 <section style="padding-top:0"><div class="wrap">{proposal_notice()}</div></section>
 <section style="padding-top:0"><div class="wrap">{code_bids(code)}{exc_html}
@@ -399,6 +401,7 @@ else{{o.className='result no';o.textContent='Over the limit: not small under NAI
         body += f'''<section><div class="wrap grid facts">{facts}</div></section>
 <section style="padding-top:0"><div class="wrap"><div class="prose">{g["body"]}
 {more}
+{insight.state_market(g["code"], g["name"], bids, {r["naics"]: r["title"] for r in main}, CODE_PAGES, setaside, upd)}
 <h2>Official sources</h2><ul>{links}</ul>
 <p class="note">Last checked against these sources on {human(g.get("checked", CHECKED))}. This page is general information, not legal advice. Rules and fees change; confirm with the agency before you bid or sign a contract.</p>
 {bidline}

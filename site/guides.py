@@ -114,7 +114,7 @@ GUIDES = [
 <h2>Who can write the bond</h2>
 <p>Corporate sureties on federal bonds must appear on the Treasury Department’s list of approved sureties (Circular 570), and each bond must be within that surety’s listed underwriting limit. Individual sureties and other security are allowed only under the FAR’s conditions. Ask your surety agent to confirm before you bid.</p>
 <h2>For subcontractors and suppliers</h2>
-<p>If you work under a prime contractor on a bonded federal job and are not paid, you can claim against the prime’s payment bond instead of filing a lien. Strict deadlines apply, including a notice to the prime contractor within 90 days of your last work for second-tier claimants. Get the bond details from the contracting office early, keep records of your last day of work, and speak to a construction attorney about the deadlines that apply to you.</p>
+<p>If you work under a prime contractor on a bonded federal job and are not paid, you can claim against the prime’s payment bond instead of filing a lien. Strict deadlines apply, including a notice to the prime contractor within 90 days of your last work for second-tier claimants. Get the bond details from the contracting office early, keep records of your last day of work, and speak to a construction attorney about the deadlines that apply to you. The full procedure is in <a href="/guides/miller-act-claim-deadlines/">Miller Act claims: the 90-day notice and the one-year deadline</a>.</p>
 """,
         "sources": [("FAR 28.101-2: bid guarantee amount", "https://www.acquisition.gov/far/28.101-2"),
                     ("FAR 28.102-1: performance and payment bonds and alternative payment protections", "https://www.acquisition.gov/far/28.102-1"),
@@ -202,6 +202,90 @@ GUIDES = [
                     ("Illinois license guide", "/state/illinois/license/"), ("California license guide", "/state/california/license/"),
                     ("Florida license guide", "/state/florida/license/"), ("Alabama license guide", "/state/alabama/license/"),
                     ("Minnesota license guide", "/state/minnesota/license/"), ("Oklahoma license guide", "/state/oklahoma/license/")],
+    },
+    {
+        "slug": "handyman-license-by-state",
+        "title": "Handyman license by state: how big a job can you do without one?",
+        "short": "Handyman license by state",
+        "desc": "Do handymen need a license? Dollar limits for small jobs in 11 states, the states where a handyman must register at any price, and those that leave it to cities.",
+        "tool": ("/state/", "See contractor licenses by state"),
+        "reviewed": "2026-12-26",
+        "body": """
+<p>Most states have no license called a “handyman license”. What decides whether you need one is the size of the job, whether it needs a building permit, and whether it touches a licensed trade. This guide sorts the states in our license guides into three groups, using the figures from each state’s licensing agency or law.</p>
+<h2>States with a small-job limit</h2>
+<p>Here a handyman can work without a contractor license up to a dollar amount. In most of them the amount includes materials, even when the customer buys nothing separately.</p>
+<div class="tablewrap"><table><thead><tr><th>State</th><th>Without a license you can take</th><th>Conditions</th></tr></thead><tbody><tr><td><a href="/state/california/license/">California</a></td><td>Jobs under $1,000</td><td>No building permit needed and no employees or helpers on the job</td></tr><tr><td><a href="/state/arizona/license/">Arizona</a></td><td>Jobs of $1,000 or less, labor and materials</td><td>No building permit needed</td></tr><tr><td><a href="/state/nevada/license/">Nevada</a></td><td>Repair or maintenance under $1,000</td><td>No building permit needed, and not a licensed trade. The Board has no handyman license</td></tr><tr><td><a href="/state/florida/license/">Florida</a></td><td>Jobs under $2,500</td><td>Casual, minor or inconsequential work only</td></tr><tr><td><a href="/state/virginia/license/">Virginia</a></td><td>Jobs of $1,000 or less</td><td>Class C covers contracts over $1,000 and under $30,000</td></tr><tr><td><a href="/state/michigan/residential-builder-license/">Michigan</a></td><td>Residential jobs under $600</td><td>The whole job counts, and it may not be split</td></tr><tr><td><a href="/state/georgia/license/">Georgia</a></td><td>Residential work up to $2,500</td><td>Electrical, plumbing and HVAC work is licensed separately</td></tr><tr><td><a href="/state/alabama/license/">Alabama</a></td><td>Residential work up to $10,000</td><td>Residential roofing needs a license over $2,500</td></tr><tr><td><a href="/state/north-carolina/license/">North Carolina</a></td><td>Projects under $40,000</td><td>This is the general contractor threshold; electrical, plumbing and heating have their own rules</td></tr><tr><td><a href="/state/tennessee/home-improvement-license/">Tennessee</a></td><td>Remodeling under $3,000</td><td>From $3,000 to $24,999 a Home Improvement license is needed in nine counties; from $25,000 a contractor’s license everywhere</td></tr><tr><td><a href="/state/louisiana/license/">Louisiana</a></td><td>Home improvement up to $7,500</td><td>Over $7,500 and up to $75,000 needs a home improvement registration</td></tr></tbody></table></div>
+<h2>States where a handyman must register or be licensed</h2>
+<p>These states or cities have no small-job limit, or one so low that it covers almost no paid work.</p>
+<div class="tablewrap"><table><thead><tr><th>State</th><th>What a handyman needs</th><th>Small-business exemption</th></tr></thead><tbody><tr><td><a href="/state/oregon/license/">Oregon</a></td><td>Construction Contractors Board license</td><td>No dollar threshold</td></tr><tr><td><a href="/state/washington/license/">Washington</a></td><td>Registration with Labor &amp; Industries, a bond and liability insurance</td><td>All construction contractors must register</td></tr><tr><td><a href="/state/new-jersey/license/">New Jersey</a></td><td>Home improvement contractor registration and $500,000 of liability insurance</td><td>Subcontractors must register too</td></tr><tr><td><a href="/state/maryland/license/">Maryland</a></td><td>Maryland Home Improvement Commission license, with an exam</td><td>Applies to anyone who does home improvements for a homeowner</td></tr><tr><td><a href="/state/massachusetts/home-improvement-contractor-registration/">Massachusetts</a></td><td>Home Improvement Contractor registration for work on existing owner-occupied homes of one to four units</td><td>Structural work that needs a permit also needs a Construction Supervisor License</td></tr><tr><td><a href="/state/pennsylvania/license/">Pennsylvania</a></td><td>Registration with the Attorney General</td><td>Under $5,000 of home improvement work in a calendar year is exempt</td></tr><tr><td><a href="/state/minnesota/license/">Minnesota</a></td><td>Residential remodeler or building contractor license</td><td>A certificate of exemption is available under $15,000 of receipts a year</td></tr><tr><td><a href="/state/new-york/nyc-home-improvement-contractor-license/">New York City</a></td><td>Home Improvement Contractor license</td><td>Jobs of $200 or less; the rest of New York State sets local rules</td></tr></tbody></table></div>
+<h2>States that leave it to cities and counties</h2>
+<p>There is no state license for general repair work, but local registration can still apply.</p>
+<div class="tablewrap"><table><thead><tr><th>State</th><th>Who sets the rules</th></tr></thead><tbody><tr><td><a href="/state/texas/handyman-license/">Texas</a></td><td>No state license for handymen. Electrical, plumbing and air conditioning work is state-licensed at any price</td></tr><tr><td><a href="/state/illinois/license/">Illinois</a></td><td>Cities and counties. The state licenses roofers and plumbers</td></tr><tr><td><a href="/state/ohio/license/">Ohio</a></td><td>Cities and counties. The state licenses five commercial trades</td></tr><tr><td><a href="/state/colorado/license/">Colorado</a></td><td>Cities and counties. The state licenses electricians and plumbers</td></tr><tr><td><a href="/state/kentucky/license/">Kentucky</a></td><td>Cities and counties. The state licenses electrical, plumbing and HVAC contractors</td></tr><tr><td><a href="/state/oklahoma/license/">Oklahoma</a></td><td>Cities. The state licenses the building trades and registers roofers</td></tr><tr><td><a href="/state/missouri/license/">Missouri</a></td><td>Cities and counties</td></tr><tr><td><a href="/state/indiana/license/">Indiana</a></td><td>Cities and counties. The state licenses only plumbers</td></tr></tbody></table></div>
+<h2>Four rules that apply almost everywhere</h2>
+<ol><li><b>Electrical, plumbing and HVAC work is separate.</b> Where the state licenses these trades, a small-job limit for general work does not let a handyman do them.</li>
+<li><b>A building permit can end the exemption.</b> California, Arizona and Nevada all require a license when the job needs a permit, even for a few hundred dollars.</li>
+<li><b>Splitting a job does not work.</b> California and Michigan say so expressly: the price of the whole job counts, not the price on each invoice.</li>
+<li><b>City rules come on top.</b> A state exemption does not remove a city’s own registration, business license or permit rules.</li></ol>
+<h2>Example: a $900 bathroom repair</h2>
+<p>A handyman quotes $900, materials included, to replace tiles and repair drywall, with no permit needed. Working alone, they can do it without a contractor license in California, Arizona, Virginia and Florida. In Michigan the same job is over the $600 limit and needs a license that lists the trade. In Oregon it needs a license at any price. If the job also moves a water pipe, the plumbing rules apply in all of them.</p>
+<h2>If you want to take bigger jobs</h2>
+<p>Going over the limit once is enough to need the license, so apply before you quote the larger job. The state guides list the exam, bond, insurance and fees. If you plan to work across a state line, see <a href="/guides/contractor-license-reciprocity-by-state/">contractor license reciprocity by state</a>, and for the difference between the three kinds of paperwork, <a href="/guides/contractor-license-vs-registration-vs-permit/">license vs registration vs permit</a>.</p>
+<p class="note">Each row summarizes the linked state guide, which lists the official sources and the date they were last checked. States missing from the tables either have a different structure or are not covered yet: see <a href="/state/">contractor licenses by state</a>.</p>
+""",
+        "sources": [("CSLB: minor work limit rises to $1,000", "https://www.cslb.ca.gov/Resources/IndustryBulletins/2024/AB%202622%20Implementation.FINAL.pdf"),
+                    ("Arizona ROC: license classifications and handyman exemption", "https://azroc.gov/license-classifications"),
+                    ("Nevada State Contractors Board: exemptions", "https://www.nvcontractorsboard.com/licensing/exemptions/"),
+                    ("Florida Statutes 489.103: exemptions", "https://www.flsenate.gov/Laws/Statutes/2025/489.103"),
+                    ("ContractorRules state guides (agency sources on each page)", "/state/")],
+    },
+    {
+        "slug": "miller-act-claim-deadlines",
+        "title": "Miller Act claims: the 90-day notice and the one-year deadline",
+        "short": "Miller Act claims",
+        "desc": "How an unpaid subcontractor or supplier claims on a federal payment bond: who can claim, the 90-day notice, the one-year limit, and the Little Miller Acts of four states.",
+        "tool": ("/guides/federal-construction-bonds-miller-act/", "When federal contracts need bonds"),
+        "reviewed": "2026-12-26",
+        "body": """
+<p>You cannot put a lien on federal property. If a prime contractor on a federal construction job does not pay, the Miller Act gives unpaid subcontractors and suppliers a claim on the prime’s <b>payment bond</b> instead. The claim has two deadlines, and missing either one normally ends it.</p>
+<h2>The two deadlines</h2>
+<div class="tablewrap"><table><thead><tr><th>Your contract is with</th><th>Written notice to the prime contractor</th><th>Earliest you can sue</th><th>Latest you can sue</th></tr></thead><tbody>
+<tr><td>The prime contractor</td><td>Not required by the Act</td><td>90 days after your last labor or materials, if still unpaid</td><td>One year after your last labor or materials</td></tr>
+<tr><td>A subcontractor, not the prime</td><td>Within 90 days of your last labor or materials</td><td>90 days after your last labor or materials, if still unpaid</td><td>One year after your last labor or materials</td></tr>
+</tbody></table></div>
+<p>The clock runs from the last day you did the work or supplied the material that the claim is for. It does not run from the invoice date or from the day the whole project finished.</p>
+<h2>Example with dates</h2>
+<p>A supplier delivers pipe to a subcontractor on a Navy job. The last delivery is on April 7, 2027, and the subcontractor never pays. The supplier has no contract with the prime, so written notice must be given to the prime by <b>July 6, 2027</b>, which is 90 days later. The lawsuit must be filed by <b>April 7, 2028</b>.</p>
+<h2>Who can claim</h2>
+<ul><li><b>First tier:</b> anyone with a direct contract with the prime contractor, whether a subcontractor or a supplier.</li>
+<li><b>Second tier:</b> anyone with a direct contract with a subcontractor, if they give the 90-day notice.</li>
+<li><b>Further down:</b> the Act describes only these two groups. A supplier to a second-tier company should not count on the bond.</li></ul>
+<h2>What the notice must say and how to send it</h2>
+<p>The notice must state the amount claimed with substantial accuracy and name the party you supplied or worked for. It must be delivered in a way that gives written, third-party proof of delivery, or in a way a U.S. marshal could serve a summons. A phone call or a text message to the site manager is not enough.</p>
+<h2>How to get the bond</h2>
+<p>Ask the contracting officer. Under the Federal Acquisition Regulation, on request the officer must give a subcontractor or supplier the name and address of the surety. For contracts that are not for commercial products or services, the officer must also give the penal amount of the bond and a copy of it, and may charge a reasonable fee for copying.</p>
+<h2>Where the case is filed</h2>
+<p>The suit is brought in the name of the United States for the use of the person suing, in the federal district court for the place where the contract was performed, whatever the amount. A waiver of the right to sue on the bond is valid only if it is in writing, signed by the person giving it up, and signed after they supplied labor or materials. A clause in the original subcontract that gives up the right in advance does not count.</p>
+<h2>Little Miller Acts: state and local projects</h2>
+<p>The federal act covers only federal contracts. Every state has its own rules for state, county and city jobs, often called a “Little Miller Act”. The thresholds and deadlines differ, so never apply the federal ones to a school or a city road. Four examples:</p>
+<div class="tablewrap"><table><thead><tr><th>State</th><th>When a bond is required</th><th>Points to note</th></tr></thead><tbody>
+<tr><td>Florida (s. 255.05)</td><td>State contracts over $100,000. Local governments may exempt contracts of $200,000 or less</td><td>A claimant with no contract with the prime serves a notice to contractor within 45 days of starting, and a notice of nonpayment no later than 90 days after finishing. Suit within one year of finishing</td></tr>
+<tr><td>Texas (Gov’t Code 2253.021)</td><td>Payment bond over $25,000, or over $50,000 when the owner is a municipality. Performance bond over $100,000</td><td>The two bonds have different thresholds, so a job can have one without the other</td></tr>
+<tr><td>California (Civil Code 9550)</td><td>Payment bond on public works contracts over $25,000</td><td>This section does not cover contracts with state entities, which have their own rule in the Public Contract Code</td></tr>
+<tr><td>North Carolina (G.S. 44A-26 to 28)</td><td>Projects over $300,000, for each contract over $50,000. For state agencies the project threshold is $500,000</td><td>Notice within 120 days for a claimant with no contract with the contractor. Suit within one year of the last work or of final settlement, whichever is later</td></tr>
+</tbody></table></div>
+<h2>Protect your claim from the first day</h2>
+<ol><li>Ask for a copy of the payment bond before you start, not after a payment is late.</li>
+<li>Keep dated delivery tickets and daily reports, because the last date decides both deadlines.</li>
+<li>Put the 90-day date in your calendar at every delivery if you work for a subcontractor.</li>
+<li>Speak to a construction attorney well before the year is over. Negotiating with the prime or the surety does not by itself stop the clock.</li></ol>
+""",
+        "sources": [("40 U.S.C. 3133: rights of persons furnishing labor or material", "https://www.law.cornell.edu/uscode/text/40/3133"),
+                    ("40 U.S.C. 3131: bonds of contractors of public buildings or works", "https://www.law.cornell.edu/uscode/text/40/3131"),
+                    ("FAR 28.106-6: furnishing information", "https://www.acquisition.gov/far/28.106-6"),
+                    ("Florida Statutes 255.05", "https://www.flsenate.gov/Laws/Statutes/2026/255.05"),
+                    ("Texas Government Code 2253.021", "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2253.htm"),
+                    ("California Civil Code 9550", "https://california.public.law/codes/civil_code_section_9550"),
+                    ("North Carolina G.S. Chapter 44A, Article 3", "https://ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_44A/Article_3.html")],
     },
 ]
 
