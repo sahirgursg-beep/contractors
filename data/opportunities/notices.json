@@ -1,5 +1,24 @@
 [
 {
+"noticeId": "492c34a79cf7461086ab40714462a74e",
+"title": "Defense Supply Center Richmond(DSCR) B201 Restroom C117 and C121 Renovation",
+"solicitationNumber": "SP470327Q0007",
+"fullParentPathName": "DEPT OF DEFENSE.DEFENSE LOGISTICS AGENCY.DCSO.DCSO RICHMOND.DCSO RICHMOND DIVISION #1",
+"postedDate": "2026-12-26",
+"type": "Combined Synopsis/Solicitation",
+"baseType": "Combined Synopsis/Solicitation",
+"typeOfSetAside": "SBA",
+"typeOfSetAsideDescription": "Small Business Set Aside - Total",
+"responseDeadLine": "2027-01-15T17:00:00-05:00",
+"naicsCode": "236220",
+"classificationCode": "Z2AZ",
+"active": "Yes",
+"archiveDate": "2027-01-30",
+"uiLink": "https://sam.gov/workspace/contract/opp/492c34a79cf7461086ab40714462a74e/view",
+"state": "VA",
+"city": "0"
+},
+{
 "noticeId": "9a8e4903fd544c83aaeac9fe30f026c2",
 "title": "National Park Service - Nuclear Lake Dam Repairs",
 "solicitationNumber": "140PP027Q0093",
@@ -18485,26 +18504,6 @@
 "office_state": "WA"
 },
 {
-"noticeId": "ee88d90e21cd4e71bef3692a72084722",
-"title": "COMPONENT REBUILD SHOP (PHASE 1) LETTERKENNY ARMY DEPOT, PENNSYLVANIA  ",
-"solicitationNumber": "W912DR27RA002",
-"fullParentPathName": "DEPT OF DEFENSE.DEPT OF THE ARMY.US ARMY CORPS OF ENGINEERS.ENGINEER DIVISION NORTH ATLANTIC.ENDIST BALTIMORE.W2SD ENDIST BALTIMORE",
-"postedDate": "2026-12-09",
-"type": "Solicitation",
-"baseType": "Solicitation",
-"typeOfSetAside": null,
-"typeOfSetAsideDescription": null,
-"responseDeadLine": "2026-12-12T15:00:00-05:00",
-"naicsCode": "236220",
-"classificationCode": "Y1JZ",
-"active": "Yes",
-"archiveDate": "2027-12-09",
-"uiLink": "https://sam.gov/workspace/contract/opp/ee88d90e21cd4e71bef3692a72084722/view",
-"state": null,
-"city": null,
-"office_state": "MD"
-},
-{
 "noticeId": "edb49af42c924fc9b04ad638714436b0",
 "title": "DECK CONSTRUCTION",
 "solicitationNumber": "140FF027Q0122",
@@ -34661,26 +34660,6 @@
 "uiLink": "https://sam.gov/workspace/contract/opp/43d530b7b96f470e904f8808b0619952/view",
 "state": "FL",
 "city": "73050"
-},
-{
-"noticeId": "4192a0928e8744108fbd0260c5aba679",
-"title": "Design-Build Design-Bid-Build Multiple-Award Task-Order Contract in Lithuania and Latvia",
-"solicitationNumber": "W912GB27RA011",
-"fullParentPathName": "DEPT OF DEFENSE.DEPT OF THE ARMY.US ARMY CORPS OF ENGINEERS.ENGINEER DIVISION NORTH ATLANTIC.ENDIST EUROPE.W2SD ENDIST EUROPE",
-"postedDate": "2026-11-13",
-"type": "Presolicitation",
-"baseType": "Sources Sought",
-"typeOfSetAside": "NONE",
-"typeOfSetAsideDescription": "No Set aside used",
-"responseDeadLine": "2026-12-12T14:00:00+01:00",
-"naicsCode": "236220",
-"classificationCode": "Y1JZ",
-"active": "Yes",
-"archiveDate": "2026-12-27",
-"uiLink": "https://sam.gov/workspace/contract/opp/4192a0928e8744108fbd0260c5aba679/view",
-"state": null,
-"city": null,
-"office_state": "AE"
 },
 {
 "noticeId": "374ab22dd4464cb7aae5237d8827623e",
