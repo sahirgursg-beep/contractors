@@ -347,4 +347,68 @@ PAGES = [
         "links": [("Indianapolis BNS: contractor licenses", "https://www.indy.gov/activity/contractor-licenses"),
                   ("Indiana PLA: plumbing licensing", "https://www.in.gov/pla/professions/plumbing-home/plumbing-licensing-information/")],
     },
+    {
+        "state": "kentucky", "slug": "hvac-license", "h1": "Kentucky HVAC license",
+        "title": "Kentucky HVAC license: master, journeyman, exam and fees",
+        "answer": "Kentucky licenses HVAC work statewide. A master HVAC contractor license costs $250 a year and needs two years as a journeyman, an exam and insurance; a journeyman license costs $50 a year and needs two years of HVAC work and an exam.",
+        "facts": [("Master license", "$250 / year"), ("Journeyman license", "$50 / year"), ("Experience", "2 years each"), ("Passing score", "70%")],
+        "checked": "2026-12-29",
+        "body": f"""
+<h2>Which license you need</h2>
+<p>The question to ask is who answers for the job. To contract for HVAC work in Kentucky, pull the permits and take responsibility for the result, you need a <b>master HVAC contractor</b> license. To install and repair systems for someone who holds one, you need a <b>journeyman HVAC mechanic</b> license. People still learning the trade register as apprentices, which is free, and a journeyman must be on site with them.</p>
+<p>These are state licenses, issued by the Division of HVAC in the Department of Housing, Buildings and Construction. That is different from general contracting, which Kentucky leaves to <a href="/state/kentucky/license/">cities and counties</a>.</p>
+{T(["", "Journeyman", "Master"], [
+    ["Minimum age", "18", "18"],
+    ["Immigration status", "U.S. citizen or authorized to work", "U.S. citizen or authorized to work"],
+    ["Experience", "2 years of HVAC work", "2 years as a journeyman under a master, as a master, or as a licensed mechanical engineer"],
+    ["Exam fee (not refundable)", "$50", "$150"],
+    ["License fee, 12 months", "$50", "$250"],
+    ["Insurance", "Not required for the license", "$500,000 general liability and $300,000 property damage"],
+    ["Can pull permits", "No", "Yes"],
+])}
+<h2>How the two years are counted</h2>
+<p>A year is not just a date on a calendar. The regulation counts one year as at least 1,500 hours of HVAC work within 12 months in a row, so part-time work can take longer than two years to qualify.</p>
+<p>The department accepts a W-2, an affidavit from the master contractor who supervised you, a copy of a license from another state, or a DD 214 for military service. If you worked in a state that does not license HVAC, you need work records it can verify. A year of approved HVAC schooling or professional training can stand in for one of the two journeyman years, but not for both.</p>
+<h2>The exam</h2>
+<p>The journeyman exam covers codes, standards and recommended practice for HVAC systems. The master exam adds business law and regulation. You need 70% on either one, and a passing score stays valid for three years, so you can pass first and apply later. If you fail, you pay the exam fee again but do not resend your documents.</p>
+<p>The department’s exam sheet of January 2024 says both exams are open book and that there is no study guide. It lists these books:</p>
+<ul>
+<li><b>Journeyman:</b> National Fuel Gas Code (2009) and International Residential Code (2015).</li>
+<li><b>Master:</b> National Fuel Gas Code (2009) and International Mechanical Code (2015).</li>
+</ul>
+<p>Confirm the editions and how to book with the Division of HVAC before you buy anything. An older bulletin from 2020 is still online with a different fee and an outside testing company.</p>
+<h2>What the first year costs</h2>
+<p>For a journeyman, the exam and a 12-month license come to $100. For a master, they come to $400, before the cost of insurance.</p>
+<p>Your own first payment will probably differ, because licenses expire on the last day of your birth month. The first license therefore runs from 7 to 18 months and the fee follows its length. The state’s example is a master applicant with an October birthday who applies in July: the license lasts 15 months and costs $312.50.</p>
+<h2>Renewal, and what being late costs</h2>
+<p>Both licenses are renewed every year by the end of your birth month. The state’s continuing education rule asks for at least six hours in the 12 months before renewal. A first renewal is exempt if the license was issued less than 12 months earlier. Masters also send current proof of insurance.</p>
+{T(["Situation", "Journeyman", "Master"], [
+    ["Renewed on time", "$50", "$250"],
+    ["Up to 60 days late, extra fee", "$25", "$125"],
+    ["Later, within 3 years, extra fee per 12 months", "$50, up to $150", "$250, up to $750"],
+    ["More than 3 years", "Apply again as new", "Apply again as new"],
+])}
+<p>The license expires as soon as the date passes, even though the state still accepts a late renewal. If you are stopping work for a while, inactive status costs $20 and a master does not have to keep insurance during it, but any HVAC work on an inactive license can cost you every HVAC license you hold.</p>
+<h2>Permits</h2>
+<p>A permit is needed for the first system in a new building, for an extra system in an addition, and for the first system put into an existing building. For a one- or two-family home it costs $105 for the first system and $50 for each one after that. Three inspections are included, and any more are $50 each. Commercial permits start at $125 and rise with the value of the installation.</p>
+<h2>Who does not need a license</h2>
+<ul>
+<li>Owners working on a property they own and live in. For a new system they still need a homeowner permit, must do all the work themselves, and can get only one such permit in five years.</li>
+<li>Full-time maintenance staff doing routine HVAC maintenance for their employer.</li>
+<li>Anyone installing or repairing residential window air conditioners.</li>
+<li>Duct cleaners who do not install or repair the system.</li>
+</ul>
+<p>The exemption for owners does not cover a rental house you own but do not live in.</p>
+<h2>Licensed in another state</h2>
+<p>Kentucky accepts reciprocity only where it has an agreement with your state, and it asks for a letter of good standing from your licensing agency. We did not find a current list of those states on the department’s site, so call the Division of HVAC on 502-573-0395 before you count on it. Without an agreement, an out-of-state license can still help to prove your experience.</p>
+""",
+        "links": [("815 KAR 8:010: HVAC licensing requirements, fees and renewal", "https://apps.legislature.ky.gov/law/kar/titles/815/008/010/"),
+                  ("KRS 198B.658: qualifications for licensure", "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=52407"),
+                  ("KRS 198B.668: insurance requirements", "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46948"),
+                  ("KRS 198B.674: exemptions", "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=52147"),
+                  ("815 KAR 8:070: installation permits", "https://apps.legislature.ky.gov/law/kar/titles/815/008/070/"),
+                  ("815 KAR 2:010: continuing education", "https://apps.legislature.ky.gov/law/kar/titles/815/002/010/"),
+                  ("Master HVAC contractor application (Form HVAC 1)", "https://dhbc.ky.gov/Documents/HVAC%201%20-%20Master%20Contractor%20License%20Application.pdf"),
+                  ("HVAC exam requirements (January 2024)", "https://dhbc.ky.gov/Documents/HVAC%20IN%20PERSON%20EXAM%20REQUIREMENTS%201.11.24.pdf")],
+    },
 ]

@@ -654,6 +654,7 @@ GUIDES += [
         "body": """
 <h2>State trade licenses</h2>
 <p>The Kentucky Department of Housing, Buildings and Construction (HBC) licenses electrical, plumbing and HVAC contractors, and those licenses are required wherever the work is done in the state. Each trade has its own experience and exam requirements. A local general contractor license does not authorize trade work, and a state trade license does not cover general contracting.</p>
+<p>HVAC shows how the state system works. A master HVAC contractor, who may contract for work and pull permits, pays $250 a year and must carry $500,000 of general liability and $300,000 of property damage insurance. A journeyman, who works under a master, pays $50 a year. Both need two years of experience and a 70% exam score. The <a href="/state/kentucky/hvac-license/">Kentucky HVAC license guide</a> covers the exam, renewal and permits.</p>
 <h2>General contractors: local licenses</h2>
 <p>General contracting is licensed by local governments. Louisville Metro, Lexington and other cities and counties set their own registration, insurance and permit rules, so check with the building department where you will work. General contractors usually subcontract electrical, plumbing and HVAC work to state-licensed contractors.</p>
 """,
