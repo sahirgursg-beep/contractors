@@ -39,6 +39,25 @@
 "city": "Chania"
 },
 {
+"noticeId": "f05999c772cf4efd8a2b5a1373eac009",
+"title": "PreSolicitation Step 1 Court Security Project Construction Colmer FBCT Hattiesburg, MS",
+"solicitationNumber": "47PB5227R0006",
+"fullParentPathName": "GENERAL SERVICES ADMINISTRATION.PUBLIC BUILDINGS SERVICE.PBS CAPITAL PROJECTS - ZONES 3 & 4 BRANCH",
+"postedDate": "2026-12-28",
+"type": "Presolicitation",
+"baseType": "Presolicitation",
+"typeOfSetAside": "NONE",
+"typeOfSetAsideDescription": "No Set aside used",
+"responseDeadLine": "2027-01-08T16:00:00-06:00",
+"naicsCode": "236220",
+"classificationCode": "Y1AA",
+"active": "Yes",
+"archiveDate": "2027-01-23",
+"uiLink": "https://sam.gov/workspace/contract/opp/f05999c772cf4efd8a2b5a1373eac009/view",
+"state": "MS",
+"city": "Hattiesburg"
+},
+{
 "noticeId": "effb6bad6e2d4ceeb40c9ae5adb30821",
 "title": "REPLACE GENERATOR, BUILDING 372, DAM NECK ANNEX",
 "solicitationNumber": "N4008525R0043",
