@@ -20,6 +20,26 @@
 "office_state": "VA"
 },
 {
+"noticeId": "faa459f1553a428c85fc8ba37df0e094",
+"title": "Z--MN-MORRIS WMD-GUTTERS AND SNOW GUARDS",
+"solicitationNumber": "140FC226Q0050",
+"fullParentPathName": "INTERIOR, DEPARTMENT OF THE.DEPARTMENTAL OFFICES.FWS CONTRACTING ACTIVITY",
+"postedDate": "2026-12-29",
+"type": "Award Notice",
+"baseType": "Award Notice",
+"typeOfSetAside": null,
+"typeOfSetAsideDescription": null,
+"responseDeadLine": null,
+"naicsCode": "238990",
+"classificationCode": "Z2AA",
+"active": "Yes",
+"archiveDate": "2027-01-13",
+"uiLink": "https://sam.gov/workspace/contract/opp/faa459f1553a428c85fc8ba37df0e094/view",
+"state": null,
+"city": null,
+"office_state": "VA"
+},
+{
 "noticeId": "f6e7097893fd4f38b235a08257280335",
 "title": "191N6527Q0014-Provide services for painting of exterior & interior perimeter walls at American Embassy",
 "solicitationNumber": "191N6527Q0014",
@@ -505,6 +525,25 @@
 "state": null,
 "city": null,
 "office_state": "FL"
+},
+{
+"noticeId": "8b370fb85dc54a41b890cebccdd72400",
+"title": "Industry Day - Fort Sheridan Area Maintenance Support Activity (AMSA) – Construction Management at Risk using Other Transaction Authority (CM@Risk w/OTA)",
+"solicitationNumber": "W912QR-27-SHERIDAN-AMSA",
+"fullParentPathName": "DEPT OF DEFENSE.DEPT OF THE ARMY.US ARMY CORPS OF ENGINEERS.ENGINEER DIVISION GREAT LAKES AND OHIO.ENDIST LOUISVILLE.W072 ENDIST LOUISVILLE",
+"postedDate": "2026-12-29",
+"type": "Special Notice",
+"baseType": "Special Notice",
+"typeOfSetAside": null,
+"typeOfSetAsideDescription": null,
+"responseDeadLine": "2027-01-07T09:00:00-06:00",
+"naicsCode": "236220",
+"classificationCode": "Y1EB",
+"active": "Yes",
+"archiveDate": "2027-02-05",
+"uiLink": "https://sam.gov/workspace/contract/opp/8b370fb85dc54a41b890cebccdd72400/view",
+"state": "IL",
+"city": "Fort Sheridan"
 },
 {
 "noticeId": "874b2ad1e2df4c72a531d1032080427d",
