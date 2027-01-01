@@ -133,7 +133,7 @@ GUIDES = [
 <p>Section 489.105(3) of the Florida Statutes splits the state’s contractor categories into two divisions:</p>
 <div class="tablewrap"><table><thead><tr><th>Division</th><th>License</th><th>What it covers</th></tr></thead><tbody>
 <tr><td>I</td><td>General contractor</td><td>Any work that needs a license under the chapter, with no limit on building type or height</td></tr>
-<tr><td>I</td><td>Building contractor</td><td>Commercial and residential buildings up to three stories, and non-structural remodeling or repair of any building</td></tr>
+<tr><td>I</td><td><a href="/state/florida/certified-building-contractor/">Building contractor</a></td><td>Commercial and residential buildings up to three stories, and non-structural remodeling or repair of any building</td></tr>
 <tr><td>I</td><td>Residential contractor</td><td>One-, two- and three-family homes of up to two habitable stories</td></tr>
 <tr><td>II</td><td>Sheet metal</td><td>Sheet metal work, including air-handling systems and ductwork</td></tr>
 <tr><td>II</td><td>Roofing</td><td>Roofing, including waterproofing, roof coatings and skylights</td></tr>

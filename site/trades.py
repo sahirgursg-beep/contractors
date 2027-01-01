@@ -411,4 +411,87 @@ PAGES = [
                   ("Master HVAC contractor application (Form HVAC 1)", "https://dhbc.ky.gov/Documents/HVAC%201%20-%20Master%20Contractor%20License%20Application.pdf"),
                   ("HVAC exam requirements (January 2024)", "https://dhbc.ky.gov/Documents/HVAC%20IN%20PERSON%20EXAM%20REQUIREMENTS%201.11.24.pdf")],
     },
+    {
+        "state": "florida", "slug": "certified-building-contractor", "h1": "Florida certified building contractor license (CBC)",
+        "title": "Florida certified building contractor (CBC): exam, fees, scope",
+        "answer": "A Florida certified building contractor can build commercial and residential buildings of up to three stories anywhere in the state. You need four years of experience, a three-part exam ($295 in fees) and a $245 or $145 application.",
+        "facts": [("Building height", "Up to 3 stories"), ("Experience", "4 years"), ("Exam", "3 parts, 70% each"), ("Exam fees", "$295")],
+        "checked": "2027-01-01",
+        "body": f"""
+<h2>What the license lets you build</h2>
+<p>The height limit is the whole point of this license. A certified building contractor may construct commercial buildings and single or multiple dwellings of up to three stories, with their accessory structures. Above three stories you can still remodel, repair or improve a building of any size, as long as the work does not touch its structural members.</p>
+<p>Take a five-story office building. Refitting the offices on the fourth floor is inside the license if no structural member is affected. Cutting a new opening through a load-bearing wall on the same floor is not: that job needs a general contractor.</p>
+{T(["License", "New buildings", "Limits"], [
+    ["Residential contractor", "Homes for one, two or three families", "Two habitable stories above no more than one uninhabitable story"],
+    ["Building contractor", "Commercial and residential", "Three stories; non-structural work on a building of any size"],
+    ["General contractor", "Any type", "No height limit"],
+])}
+<p>“Certified” means the license is valid in every Florida city and county without a local competency test. A “registered” contractor qualified locally and can contract only in that area. The <a href="/state/florida/license/">Florida license guide</a> covers the other categories.</p>
+<h2>Building or general contractor: which to apply for</h2>
+<p>The two applications look alike. Both ask for four years of experience in the same list of structural work, and both have a three-part exam. Two things separate them:</p>
+<ul>
+<li><b>Tall buildings.</b> A general contractor applicant must show at least one year of experience on structures of four or more stories. A building contractor applicant does not have to.</li>
+<li><b>Exam length.</b> The two trade parts have 50 scored questions each for building contractors and 60 each for general contractors.</li>
+</ul>
+<p>If all your experience is on low-rise work, the building license is the one you can document today. It is also a step up: after four years of experience in the classification, a certified building contractor can qualify for the general license by passing the general contractor exam.</p>
+<h2>Experience the board accepts</h2>
+<p>The usual route is four years as a worker or foreman, with at least one of them as foreman. One year means 2,000 hours. College credits can replace part of it:</p>
+{T(["Education", "Experience you still need"], [
+    ["Four-year construction-related degree", "1 year of proven experience"],
+    ["3 years of college credits", "1 year as foreman"],
+    ["2 years of college credits", "1 year as worker and 1 year as foreman"],
+    ["1 year of college credits", "2 years as worker and 1 year as foreman"],
+    ["None", "4 years, at least 1 of them as foreman"],
+])}
+<p>A certified residential contractor can also move up after three years in that classification, by passing the building contractor exam. Military service has its own options on the application form.</p>
+<p>The years must be commercial construction, and they must cover at least four of these six areas:</p>
+<ul>
+<li>foundations or slabs larger than 20,000 square feet</li>
+<li>masonry walls</li>
+<li>steel erection</li>
+<li>column erection</li>
+<li>elevated slabs</li>
+<li>formwork for structural reinforced concrete</li>
+</ul>
+<p>This is where home builders can get stuck. Sheds, garages and barns do not count, and neither does work done under an exemption from licensing. Out-of-state experience can count. Before you pay for the exam, list your projects with their stories, square footage and materials, because the form asks for exactly that.</p>
+<h2>The exam</h2>
+{T(["Part", "Scored questions", "Time", "Fee"], [
+    ["Business and Finance", "120", "6.5 hours", "$80"],
+    ["Contract Administration", "50", "4.5 hours", "$40"],
+    ["Project Management", "50", "4.5 hours", "$40"],
+    ["Registration, charged each time you register", "", "", "$135"],
+])}
+<p>All three parts are taken on a computer. You register with Professional Testing, Inc., wait for its approval, and then book a seat with Pearson VUE. The pass mark is 70% on each part and scores are not rounded up. You may bring books, but only unaltered published editions on the state’s approved reference list.</p>
+<p>You have four years from your first scheduled exam date to pass every part, with no limit on attempts. Each new registration costs another $135, so booking a part before you are ready is the expensive mistake.</p>
+<h2>What it costs to get licensed</h2>
+<p>The application fee depends on the calendar, because every certified license expires on the same day, August 31 of even-numbered years:</p>
+{T(["When you apply", "Application fee"], [
+    ["May 1 of an even year to August 31 of an odd year", "$245"],
+    ["September 1 of an odd year to April 30 of an even year", "$145"],
+])}
+<p>Someone who passes all three parts on one registration and applies in early 2027 pays $295 for the exam and $245 for the application, $540 in total. From September 1, 2027 to April 30, 2028 the same total is $440. Fingerprinting, the credit report, exam books and insurance come on top.</p>
+<h2>What to send with the application</h2>
+<ul>
+<li><b>Credit report</b> from a national agency with a FICO score. At 660 or higher, with no unpaid liens or judgments, it is enough. Below 660 you add a board-approved 14-hour financial responsibility course. There is no minimum net worth.</li>
+<li><b>Electronic fingerprints</b>, checked by the state police and the FBI.</li>
+<li><b>Liability insurance</b> of $300,000 and property damage cover of $50,000, for an active license.</li>
+<li><b>Workers’ compensation</b> cover, or an exemption.</li>
+</ul>
+<p>To work through a company, use the form for a contractor who is qualifying a business. It also asks for a credit report on that business. The state says licenses are usually issued within two weeks after the board meeting that approves the application.</p>
+<h2>Work you still have to subcontract</h2>
+<p>A building contractor runs the job but does not hold every trade. Electrical, mechanical, plumbing, roofing, sheet metal, swimming pool and air-conditioning work must go to a contractor licensed in that trade, unless you hold that license too. One exception helps on new buildings: you may install wood, asphalt or fiberglass shingles yourself on a new building you are constructing. Site work such as clearing and grading is allowed only on the lot where your building stands.</p>
+<h2>Keeping the license</h2>
+<p>Certified licenses renew by August 31 of each even-numbered year, with 14 hours of continuing education per cycle. For building contractors, that includes one hour on wind mitigation.</p>
+<p>Contracting without a license is a first-degree misdemeanor the first time. It becomes a third-degree felony for a repeat offense, or during a state of emergency declared by the governor, which in Florida often means after a hurricane.</p>
+""",
+        "links": [("Florida Statutes 489.105: definitions", "https://www.flsenate.gov/Laws/Statutes/2026/489.105"),
+                  ("Florida Statutes 489.111: qualifying for the exam", "https://www.flsenate.gov/Laws/Statutes/2026/489.111"),
+                  ("Florida Statutes 489.113: subcontracting and scope", "https://www.flsenate.gov/Laws/Statutes/2026/489.113"),
+                  ("Florida Statutes 489.127: penalties", "https://www.flsenate.gov/Laws/Statutes/2026/489.127"),
+                  ("Rule 61G4-15.001: accepted experience", "https://regulations.justia.com/states/florida/61/61g4/chapter-61g4-15/section-61g4-15-001/"),
+                  ("DBPR: application for certified building contractor (CILB 5-B)", "https://www2.myfloridalicense.com/pro/cilb/documents/CILB5B_Certified_Contractor_Individual_Building.pdf"),
+                  ("DBPR: construction exam booklet", "https://www2.myfloridalicense.com/servop/testing/documents/const_cib.pdf"),
+                  ("DBPR: exam application package and fees", "https://www2.myfloridalicense.com/servop/testing/documents/exam_applic_pack.pdf"),
+                  ("DBPR: construction industry FAQs", "https://www2.myfloridalicense.com/construction-industry/faqs/")],
+    },
 ]
