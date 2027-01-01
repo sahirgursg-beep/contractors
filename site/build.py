@@ -74,7 +74,7 @@ def page(path, title, desc, body, current="", extra=""):
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 {TAGS}
 {seo.script(seo.graph(path, body, SITE, "ContractorRules", "Compliance data for US construction contractors: open federal construction bids, SBA size standards for construction NAICS codes and state contractor license requirements.", guides.GUIDES, guides.REVIEWED, DATASETS, ARTICLES))}<style>{CSS}</style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1543873596510156" crossorigin="anonymous"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9891895184059494" crossorigin="anonymous"></script>
 {extra}
 </head>
 <body>
